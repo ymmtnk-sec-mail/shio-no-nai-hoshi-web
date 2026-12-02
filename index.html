@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>星の届く場所</title>
+<link rel="icon" href="index.png">
+<style>
+  :root { color-scheme: dark; font: 16px system-ui, sans-serif; background: #0b161e; color: #f4e6cd; }
+  body { margin: 0; overflow: hidden; }
+  #canvas { display: block; position: fixed; inset: 0; outline: none; touch-action: none; }
+  #start, #rotate { position: fixed; inset: 0; display: grid; place-content: center; text-align: center;
+    padding: 24px 10vw; background: radial-gradient(ellipse at center, #243942, #101921 72%); }
+  h1 { font-size: clamp(1.6rem, 5vw, 3.6rem); font-weight: 560; margin: 0 0 1rem; }
+  p { margin: 0.5rem 0; line-height: 1.65; }
+  button { color: inherit; background: #4c4636; font: inherit; padding: .78rem 2rem; border: 1px solid #c7a977; border-radius: 5px; }
+  progress { margin: 1rem auto 0; inline-size: min(72vw, 32rem); }
+  #rotate { display: none; z-index: 2; }
+  [hidden] { display: none !important; }
+  @media (pointer: coarse) and (orientation: portrait) {
+    #rotate { display: grid; }
+  }
+</style>
+
+</head>
+<body>
+<canvas id="canvas" tabindex="0" aria-label="星の届く場所のゲーム画面"></canvas>
+<section id="start">
+  <h1>星の届く場所</h1>
+  <button id="begin" type="button">ゲームを起動</button>
+  <progress id="progress" hidden></progress>
+  <p id="message" aria-live="polite"></p>
+</section>
+<section id="rotate" role="status"><p>端末を横向きにして遊んでください。</p></section>
+<input type="file" id="save-import" accept="application/json,.json" hidden>
+<noscript>ゲームを起動するにはJavaScriptを有効にしてください。</noscript>
+<script src="index.js"></script>
+<script>
+const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":21583392,"index.wasm":37685705},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const engine = new Engine(config);
+const canvas = document.querySelector('#canvas');
+const begin = document.querySelector('#begin');
+const progress = document.querySelector('#progress');
+const statusText = document.querySelector('#message');
+
+begin.addEventListener('click', async () => {
+  const missing = Engine.getMissingFeatures({ threads: false });
+  if (missing.length) {
+    statusText.textContent = '必要なブラウザ機能が使えません。 ' + missing.join(' / ');
+    return;
+  }
+  begin.disabled = true;
+  progress.hidden = false;
+  statusText.textContent = 'ゲームデータを読み込んでいます…';
+  try {
+    await engine.startGame({
+      canvas,
+      onProgress(current, total) {
+        if (total > 0) {
+          progress.max = total;
+          progress.value = current;
+        }
+      },
+    });
+    document.querySelector('#start').hidden = true;
+    canvas.focus();
+  } catch (error) {
+    progress.hidden = true;
+    statusText.textContent = '読み込みに失敗しました。ページを再読み込みしてお試しください。';
+    console.error(error);
+  }
+});
+// Keep browser keyboard navigation available when focus moves outside the game.
+canvas.addEventListener('keydown', event => {
+  if (['Tab', ' ', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(event.key))
+    event.preventDefault();
+});
+window.hoshiImportSave = callback => {
+  const input = document.querySelector('#save-import');
+  input.value = '';
+  input.onchange = async () => {
+    const file = input.files[0];
+    if (file) callback(file.size <= 131072 ? await file.text() : '');
+    canvas.focus();
+  };
+  input.click();
+};
+</script>
+</body>
+</html>
+

@@ -10,6 +10,8 @@
   :root { color-scheme: dark; font: 16px system-ui, sans-serif; background: #0b161e; color: #f4e6cd; }
   body { margin: 0; overflow: hidden; }
   #canvas { display: block; position: fixed; inset: 0; outline: none; touch-action: none; }
+  #safe-insets { position: fixed; visibility: hidden; pointer-events: none;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
   #start, #rotate { position: fixed; inset: 0; display: grid; place-content: center; text-align: center;
     padding: 24px 10vw; background: radial-gradient(ellipse at center, #243942, #101921 72%); }
   h1 { font-size: clamp(1.6rem, 5vw, 3.6rem); font-weight: 560; margin: 0 0 1rem; }
@@ -26,6 +28,7 @@
 </head>
 <body>
 <canvas id="canvas" tabindex="0" aria-label="星の届く場所のゲーム画面"></canvas>
+<div id="safe-insets" aria-hidden="true"></div>
 <section id="start">
   <h1>星の届く場所</h1>
   <button id="begin" type="button">ゲームを起動</button>
@@ -37,12 +40,22 @@
 <noscript>ゲームを起動するにはJavaScriptを有効にしてください。</noscript>
 <script src="index.js"></script>
 <script>
-const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":22112040,"index.wasm":37685705},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":22790188,"index.wasm":37685705},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const engine = new Engine(config);
 const canvas = document.querySelector('#canvas');
 const begin = document.querySelector('#begin');
 const progress = document.querySelector('#progress');
 const statusText = document.querySelector('#message');
+const insetElement = document.querySelector('#safe-insets');
+window.hoshiDisplayMetrics = () => {
+  const bounds = canvas.getBoundingClientRect();
+  const safe = getComputedStyle(insetElement);
+  return {
+    width: bounds.width, height: bounds.height,
+    insets: [safe.paddingLeft, safe.paddingTop, safe.paddingRight, safe.paddingBottom]
+      .map(value => Number.parseFloat(value) || 0)
+  };
+};
 
 begin.addEventListener('click', async () => {
   const missing = Engine.getMissingFeatures({ threads: false });

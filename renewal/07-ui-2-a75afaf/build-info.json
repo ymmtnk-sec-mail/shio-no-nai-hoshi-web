@@ -1,0 +1,15 @@
+{
+  "commit": "a75afaf96ae071ecf18f75e7120ef4d52eb17bd5",
+  "branch": "codex/rebuild-implementation",
+  "godot": "4.6.1.stable.official.14d19694e",
+  "renderer": "GL Compatibility",
+  "sha256": {
+    "index.audio.position.worklet.js": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8",
+    "index.audio.worklet.js": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
+    "index.html": "08d7dafb0eaacf37d2b294af3e2916b52a2de72e88cdccf957f8e24598e29c0d",
+    "index.js": "e3f56ee40e6f84371053db06692cfac15e2c8659547b11c6b2dfa1996dabd981",
+    "index.pck": "c447777467824cdb790fd63cc1a8b474bcaf1b9b4b17f2425d3e6149d7c41e6a",
+    "index.png": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
+    "index.wasm": "99962b29677e42f3ba0258bd90fdc52ad90295954c4473e816ad02cfe5ff1d4f"
+  }
+}

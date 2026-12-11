@@ -40,7 +40,7 @@
 <noscript>ゲームを起動するにはJavaScriptを有効にしてください。</noscript>
 <script src="index.js"></script>
 <script>
-const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":20883376,"index.wasm":37685705},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":21040988,"index.wasm":37685705},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const engine = new Engine(config);
 const canvas = document.querySelector('#canvas');
 const begin = document.querySelector('#begin');
@@ -50,11 +50,15 @@ const insetElement = document.querySelector('#safe-insets');
 window.hoshiDisplayMetrics = () => {
   const bounds = canvas.getBoundingClientRect();
   const safe = getComputedStyle(insetElement);
-  return {
-    width: bounds.width, height: bounds.height,
-    insets: [safe.paddingLeft, safe.paddingTop, safe.paddingRight, safe.paddingBottom]
-      .map(value => Number.parseFloat(value) || 0)
-  };
+  const insets = [safe.paddingLeft, safe.paddingTop, safe.paddingRight, safe.paddingBottom]
+    .map(value => Number.parseFloat(value) || 0);
+  const visual = window.visualViewport;
+  if (visual && matchMedia("(pointer: coarse)").matches) {
+    const clipped = [visual.offsetLeft - bounds.left, visual.offsetTop - bounds.top,
+      bounds.right - visual.offsetLeft - visual.width, bounds.bottom - visual.offsetTop - visual.height];
+    for (let edge = 0; edge < insets.length; edge++) insets[edge] = Math.max(insets[edge], clipped[edge]);
+  }
+  return { width: bounds.width, height: bounds.height, insets };
 };
 
 begin.addEventListener('click', async () => {

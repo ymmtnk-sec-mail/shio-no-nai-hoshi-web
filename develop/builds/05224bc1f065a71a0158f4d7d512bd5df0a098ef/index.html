@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>星の届く場所</title>
+<link rel="icon" href="index.png">
+<style>
+  :root { color-scheme: dark; font: 16px system-ui, sans-serif; background: #0b161e; color: #f4e6cd; }
+  html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+  body { position: fixed; inset: 0; }
+  #canvas { display: block; position: fixed; inset: 0; width: 100%; height: 100%; max-width: 100%; max-height: 100%; outline: none; touch-action: none; }
+  #safe-insets { position: fixed; visibility: hidden; pointer-events: none;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+  #start, #rotate { position: fixed; inset: 0; display: grid; place-content: center; text-align: center;
+    padding: 24px 10vw; background: radial-gradient(ellipse at center, #243942, #101921 72%); }
+  h1 { font-size: clamp(1.6rem, 5vw, 3.6rem); font-weight: 560; margin: 0 0 1rem; }
+  p { margin: 0.5rem 0; line-height: 1.65; }
+  button { color: inherit; background: #4c4636; font: inherit; padding: .78rem 2rem; border: 1px solid #c7a977; border-radius: 5px; }
+  progress { margin: 1rem auto 0; inline-size: min(72vw, 32rem); }
+  #rotate { z-index: 2; }
+  #picker-wait { position: fixed; inset: 0; z-index: 3; display: grid; place-content: center; text-align: center; background: #101921e8; }
+  #picker-wait button { min-width: 44px; min-height: 44px; }
+  [hidden] { display: none !important; }
+</style>
+
+</head>
+<body>
+<canvas id="canvas" tabindex="0" aria-label="星の届く場所のゲーム画面"></canvas>
+<div id="safe-insets" aria-hidden="true"></div>
+<section id="start">
+  <h1>星の届く場所</h1>
+  <button id="begin" type="button">ゲームを起動</button>
+  <progress id="progress" hidden></progress>
+  <p id="message" aria-live="polite"></p>
+</section>
+<section id="rotate" role="status" hidden><p id="hold-message"></p><button id="resume" type="button" hidden>ゲームに戻る</button></section>
+<section id="picker-wait" hidden>
+  <p>ファイルを選択するか、取込を取り消してください。</p>
+  <button id="picker-open" type="button">ファイルを選択</button>
+  <button id="picker-cancel" type="button">取込を取り消す</button>
+</section>
+<input type="file" id="save-import" accept="application/json,.json" hidden>
+<noscript>ゲームを起動するにはJavaScriptを有効にしてください。</noscript>
+<script src="index.js"></script>
+<script>
+const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":22849312,"index.wasm":37685705},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const engine = new Engine(config);
+const canvas = document.querySelector('#canvas');
+const begin = document.querySelector('#begin');
+const progress = document.querySelector('#progress');
+const statusText = document.querySelector('#message');
+const insetElement = document.querySelector('#safe-insets');
+const cover = document.querySelector('#rotate');
+const resume = document.querySelector('#resume');
+const ua = navigator.userAgent;
+const tablet = /iPad|Tablet/i.test(ua)
+  || (/Macintosh/i.test(ua) && navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const handset = !tablet && (/iPhone|iPod|Android.*Mobile/i.test(ua) || navigator.userAgentData?.mobile === true);
+
+window.hoshiDisplayMetrics = () => {
+  const bounds = canvas.getBoundingClientRect();
+  const safe = getComputedStyle(insetElement);
+  const insets = [safe.paddingLeft, safe.paddingTop, safe.paddingRight, safe.paddingBottom]
+    .map(value => Number.parseFloat(value) || 0);
+  const visual = window.visualViewport;
+  if (visual) {
+    const clipped = [visual.offsetLeft - bounds.left, visual.offsetTop - bounds.top,
+      bounds.right - visual.offsetLeft - visual.width, bounds.bottom - visual.offsetTop - visual.height];
+    for (let edge = 0; edge < insets.length; edge++) insets[edge] = Math.max(insets[edge], clipped[edge]);
+  }
+  const physical = screen.orientation?.type;
+  const legacyAngle = window.orientation;
+  const landscape = typeof legacyAngle === 'number' ? Math.abs(legacyAngle) === 90
+    : physical ? physical.startsWith('landscape') : screen.width > screen.height;
+  return { width: bounds.width, height: bounds.height, insets, handset, tablet, landscape };
+};
+
+let lifecycle = null;
+let running = false;
+let suspended = false;
+let blurred = false;
+let gateCheck = 0;
+let launched = false;
+let geometryFits = true;
+let stopGeneration = 0;
+let resuming = false;
+let resumeError = false;
+let stopped = false;
+let pickerActive = false;
+let pickerOutcome = "";
+window.hoshiGeometryReady = fits => {
+  if (geometryFits === fits) return;
+  geometryFits = fits;
+  queueMicrotask(refreshPlayGate);
+};
+let browserAudio = null;
+window.hoshiAudioContext = context => { browserAudio = context; if (!running) context?.suspend().catch(() => {}); };
+const reasons = () => {
+  const m = window.hoshiDisplayMetrics();
+  const w = m.width - m.insets[0] - m.insets[2];
+  const h = m.height - m.insets[1] - m.insets[3];
+  return {
+    rotate: m.handset && m.landscape,
+    space: !geometryFits || (m.handset || (!m.tablet && w <= 640)) && (w < 320 || h < (m.handset ? 580 : 453)),
+    hidden: document.hidden || suspended,
+    focus: blurred
+  };
+};
+function refreshPlayGate() {
+  const blocked = reasons();
+  const stop = Object.values(blocked).some(Boolean);
+  if (stop && !stopped) stopGeneration++;
+  stopped = stop;
+  if (stop && running) {
+    running = false;
+    lifecycle?.(false);
+    browserAudio?.suspend().catch(() => {});
+  }
+  // The native picker owns this interruption. Recheck real orientation when it closes.
+  cover.hidden = pickerActive || !stop && (!launched || running);
+  resume.hidden = cover.hidden || stop || !launched;
+  resume.disabled = resuming;
+  resume.textContent = pickerOutcome === 'selected' ? '取込を続ける' : 'ゲームに戻る';
+  // The final viewport and orientation can arrive in different frames.
+  if (!cover.hidden && gateCheck === 0) {
+    gateCheck = window.setTimeout(() => { gateCheck = 0; refreshPlayGate(); }, 200);
+  }
+  document.querySelector('#hold-message').textContent = blocked.rotate ? 'スマートフォンを縦向きにしてください。'
+    : blocked.space ? 'ブラウザの表示領域を広げてください。'
+    : stop ? 'ゲームを一時停止しました。'
+    : resumeError ? '音声を再開できませんでした。もう一度お試しください。'
+    : pickerOutcome === 'selected' ? 'ファイルを選択しました。取り込む前に内容を確認します。'
+    : pickerOutcome ? 'ファイル選択が終了しました。記録画面に戻って結果を確認してください。'
+    : 'ゲームを再開できます。';
+}
+window.hoshiPlayGate = callback => {
+  lifecycle = callback;
+  const blocked = Object.values(reasons()).some(Boolean);
+  running = !blocked;
+  callback(running);
+  refreshPlayGate();
+};
+
+for (const type of ['resize', 'orientationchange']) window.addEventListener(type, refreshPlayGate);
+screen.orientation?.addEventListener('change', refreshPlayGate);
+window.visualViewport?.addEventListener('resize', refreshPlayGate);
+window.visualViewport?.addEventListener('scroll', refreshPlayGate);
+document.addEventListener('visibilitychange', refreshPlayGate);
+window.addEventListener('blur', () => { blurred = true; refreshPlayGate(); });
+window.addEventListener('focus', () => { blurred = false; refreshPlayGate(); });
+window.addEventListener('pagehide', () => { suspended = true; refreshPlayGate(); });
+window.addEventListener('pageshow', () => { suspended = false; refreshPlayGate(); });
+const pickerWait = document.querySelector('#picker-wait');
+for (const eventType of ['pointerdown', 'pointerup', 'touchstart', 'touchend', 'keydown', 'keyup']) {
+  cover.addEventListener(eventType, event => event.stopPropagation());
+  pickerWait.addEventListener(eventType, event => event.stopPropagation());
+}
+resume.addEventListener('click', async event => {
+  event.stopPropagation();
+  if (pickerActive || resuming || running || !lifecycle || Object.values(reasons()).some(Boolean)) return;
+  const generation = stopGeneration;
+  resuming = true;
+  resumeError = false;
+  refreshPlayGate();
+  try {
+    await browserAudio?.resume();
+    if (browserAudio && browserAudio.state !== 'running') throw Error('audio suspended');
+    if (generation !== stopGeneration || Object.values(reasons()).some(Boolean)) {
+      browserAudio?.suspend().catch(() => {});
+      return;
+    }
+    // The Godot resume queue can present a modal dialog. Give it the canvas before it runs.
+    canvas.focus();
+    if (generation !== stopGeneration || Object.values(reasons()).some(Boolean)) return;
+    pickerOutcome = '';
+    running = true;
+    lifecycle(true);
+  } catch {
+    resumeError = true;
+  } finally {
+    resuming = false;
+    refreshPlayGate();
+  }
+});
+refreshPlayGate();
+
+
+begin.addEventListener('click', async () => {
+  if (Object.values(reasons()).some(Boolean)) return;
+  const missing = Engine.getMissingFeatures({ threads: false });
+  if (missing.length) {
+    statusText.textContent = '必要なブラウザ機能が使えません。 ' + missing.join(' / ');
+    return;
+  }
+  begin.disabled = true;
+  progress.hidden = false;
+  statusText.textContent = 'ゲームデータを読み込んでいます…';
+  try {
+    await engine.startGame({
+      canvas,
+      onProgress(current, total) {
+        if (total > 0) {
+          progress.max = total;
+          progress.value = current;
+        }
+      },
+    });
+    document.querySelector('#start').hidden = true;
+    launched = true;
+    refreshPlayGate();
+    if (running) canvas.focus();
+  } catch (error) {
+    progress.hidden = true;
+    statusText.textContent = '読み込みに失敗しました。ページを再読み込みしてお試しください。';
+    console.error(error);
+  }
+});
+// Keep browser keyboard navigation available when focus moves outside the game.
+canvas.addEventListener('keydown', event => {
+  if (['Tab', ' ', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(event.key))
+    event.preventDefault();
+});
+const pickerOpen = document.querySelector('#picker-open');
+const pickerCancel = document.querySelector('#picker-cancel');
+let cancelPicker = null;
+pickerCancel.addEventListener('click', () => cancelPicker?.());
+window.hoshiImportSave = callback => {
+  cancelPicker?.();
+  const oldInput = document.querySelector('#save-import');
+  const input = oldInput.cloneNode();
+  oldInput.replaceWith(input);
+  let reading = false;
+  const finish = (outcome, contents = '') => {
+    if (cancelPicker !== cancel) return;
+    cancelPicker = null;
+    pickerActive = false;
+    pickerWait.hidden = true;
+    pickerOpen.onclick = null;
+    input.onchange = null;
+    input.oncancel = null;
+    window.removeEventListener('focus', readSelection);
+    document.removeEventListener('visibilitychange', readSelection);
+    if (document.hasFocus()) blurred = false;
+    pickerOutcome = running && !Object.values(reasons()).some(Boolean) ? '' : outcome;
+    refreshPlayGate();
+    if (running) canvas.focus();
+    callback(outcome, contents);
+  };
+  const cancel = () => finish('cancelled');
+  const readSelection = async () => {
+    const file = input.files[0];
+    if (cancelPicker !== cancel || reading || !file) return;
+    reading = true;
+    pickerOpen.disabled = true;
+    try {
+      if (file.size > 131072) finish('size');
+      else finish('selected', await file.text());
+    } catch {
+      finish('read');
+    }
+  };
+  const openPicker = () => {
+    try { input.click(); }
+    catch { finish('read'); }
+  };
+  cancelPicker = cancel;
+  pickerOutcome = '';
+  pickerActive = true;
+  pickerWait.hidden = false;
+  pickerOpen.disabled = false;
+  pickerOpen.onclick = openPicker;
+  input.onchange = () => { if (input.files.length) readSelection(); else cancel(); };
+  input.oncancel = cancel;
+  window.addEventListener('focus', readSelection);
+  document.addEventListener('visibilitychange', readSelection);
+  refreshPlayGate();
+  openPicker();
+};
+window.hoshiCancelImport = () => cancelPicker?.();
+</script>
+</body>
+</html>
+

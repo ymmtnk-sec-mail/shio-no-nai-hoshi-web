@@ -11,10 +11,10 @@
 
 | 開始地点 | セーブデータ | 説明 |
 | --- | --- | --- |
-| 第1章・章末の少し手前 | [JSON取得](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/1bd11d5fefcdfbfcdc7d0fdd0d512dc5ddf6e3f3/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/ch01-before-finale.json?raw=1) | 港町リーヴェでリュネに話しかけ、道案内を頼む。章末画面で「続ける」を選び、北へ出て森の北口から第2章へ進む。 |
-| 第1章完了状態（補助） | [JSON取得](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/tools/rebuild/fixtures/ch01-end.json?raw=1) | 第1章の章末会話後の補助データ。現行Buildで取込と読込を確認済み。 |
-| 第2章・南門到着の少し手前 | [JSON取得](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/1bd11d5fefcdfbfcdc7d0fdd0d512dc5ddf6e3f3/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/ch02-before-south-gate.json?raw=1) | 北街道の迂回路開通後。北へ進んで南門に入り、到着時の会話と章末の案内を進め、「城へ向かう（第3章へ）」を選ぶ。 |
-| 第2章完了・第3章切替直前（補助） | [JSON取得](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/tools/rebuild/fixtures/ch02-end.json?raw=1) | 南門到着後、通常決定操作で章切替確認を開く。第3章進行検査に使用済み。 |
+| 第1章・章末の少し手前 | [ch01-before-finale.json](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/1bd11d5fefcdfbfcdc7d0fdd0d512dc5ddf6e3f3/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/ch01-before-finale.json?raw=1) | 港町リーヴェでリュネに話しかけ、道案内を頼む。章末画面で「続ける」を選び、北へ出て森の北口から第2章へ進む。 |
+| 第1章完了状態（補助） | [ch01-end.json](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/tools/rebuild/fixtures/ch01-end.json?raw=1) | 第1章の章末会話後の補助データ。現行Buildで取込と読込を確認済み。 |
+| 第2章・南門到着の少し手前 | [ch02-before-south-gate.json](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/1bd11d5fefcdfbfcdc7d0fdd0d512dc5ddf6e3f3/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/ch02-before-south-gate.json?raw=1) | 北街道の迂回路開通後。北へ進んで南門に入り、到着時の会話と章末の案内を進め、「城へ向かう（第3章へ）」を選ぶ。 |
+| 第2章完了・第3章切替直前（補助） | [ch02-end.json](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/tools/rebuild/fixtures/ch02-end.json?raw=1) | 南門到着後、通常決定操作で章切替確認を開く。第3章進行検査に使用済み。 |
 
 ## PA（プライベートアクション）試遊用セーブ
 
@@ -22,16 +22,16 @@
 
 | 章・PA | セーブデータ | 読込後の操作 |
 | --- | --- | --- |
-| 第1章 PA01-01 食堂 | [JSON取得](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/docs/rebuild/06-implementation/pa01-acceptance/saves/PA01-01-before-lana.json?raw=1) | ラナの帳場で決定→魚料理の話を聞く→味見する |
-| 第1章 PA01-02 宿屋 | [JSON取得](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/docs/rebuild/06-implementation/pa01-acceptance/saves/PA01-02-before-lamp.json?raw=1) | 紋章灯を調べ、リュネに聞く |
-| 第1章 PA01-03 市場 | [JSON取得](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/docs/rebuild/06-implementation/pa01-acceptance/saves/PA01-03-before-fish-stall.json?raw=1) | 魚台で品定め後、ダリオと会話して会計 |
-| 第2章 PA02-01 馬車と馬 | [JSON取得](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/1bd11d5fefcdfbfcdc7d0fdd0d512dc5ddf6e3f3/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/pa02-01-before.json?raw=1) | 湖畔街道で車輪の跡を調べ、「馬車のことを聞く」を選ぶ。 |
-| 第2章 PA02-02 温泉 | [JSON取得](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/1bd11d5fefcdfbfcdc7d0fdd0d512dc5ddf6e3f3/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/pa02-02-before.json?raw=1) | 宿の待合の椅子を調べ、「話してみる」を選ぶ。 |
-| 第2章 PA02-03 お茶 | [JSON取得](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/1bd11d5fefcdfbfcdc7d0fdd0d512dc5ddf6e3f3/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/pa02-03-before.json?raw=1) | 湖畔の町でベンチを調べ、「お茶のことを聞く」を選ぶ。 |
-| 第3章 PA03-01 | [JSON取得](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/pa03-01-before.json?raw=1) | 学院の掲示物を調べる |
-| 第3章 PA03-02 | [JSON取得](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/pa03-02-before.json?raw=1) | 甘味店の席を調べる |
-| 第3章 PA03-03 | [JSON取得](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/pa03-03-before.json?raw=1) | 詰所の練習用木剣を調べる |
-| 第3章 PA03-04 | [JSON取得](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/pa03-04-before.json?raw=1) | 見晴らし台の観察点を調べる |
+| 第1章 PA01-01 食堂 | [PA01-01-before-lana.json](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/docs/rebuild/06-implementation/pa01-acceptance/saves/PA01-01-before-lana.json?raw=1) | ラナの帳場で決定→魚料理の話を聞く→味見する |
+| 第1章 PA01-02 宿屋 | [PA01-02-before-lamp.json](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/docs/rebuild/06-implementation/pa01-acceptance/saves/PA01-02-before-lamp.json?raw=1) | 紋章灯を調べ、リュネに聞く |
+| 第1章 PA01-03 市場 | [PA01-03-before-fish-stall.json](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/docs/rebuild/06-implementation/pa01-acceptance/saves/PA01-03-before-fish-stall.json?raw=1) | 魚台で品定め後、ダリオと会話して会計 |
+| 第2章 PA02-01 馬車と馬 | [pa02-01-before.json](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/1bd11d5fefcdfbfcdc7d0fdd0d512dc5ddf6e3f3/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/pa02-01-before.json?raw=1) | 湖畔街道で車輪の跡を調べ、「馬車のことを聞く」を選ぶ。 |
+| 第2章 PA02-02 温泉 | [pa02-02-before.json](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/1bd11d5fefcdfbfcdc7d0fdd0d512dc5ddf6e3f3/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/pa02-02-before.json?raw=1) | 宿の待合の椅子を調べ、「話してみる」を選ぶ。 |
+| 第2章 PA02-03 お茶 | [pa02-03-before.json](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/1bd11d5fefcdfbfcdc7d0fdd0d512dc5ddf6e3f3/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/pa02-03-before.json?raw=1) | 湖畔の町でベンチを調べ、「お茶のことを聞く」を選ぶ。 |
+| 第3章 PA03-01 | [pa03-01-before.json](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/pa03-01-before.json?raw=1) | 学院の掲示物を調べる |
+| 第3章 PA03-02 | [pa03-02-before.json](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/pa03-02-before.json?raw=1) | 甘味店の席を調べる |
+| 第3章 PA03-03 | [pa03-03-before.json](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/pa03-03-before.json?raw=1) | 詰所の練習用木剣を調べる |
+| 第3章 PA03-04 | [pa03-04-before.json](https://github.com/ymmtnk-sec-mail/shio-no-nai-hoshi/blob/e4b8d6342cc5f3b7f45f0fd60201fcd26a431dfe/shio-no-nai-hoshi/docs/rebuild/06-implementation/ch03-acceptance/saves/pa03-04-before.json?raw=1) | 見晴らし台の観察点を調べる |
 
 Build `24384b0` で第1章PA3件の取込・読込と開始操作、第2・3章PA各セーブの取込・発火・完了保存を確認済みです。
 
@@ -39,7 +39,7 @@ Build `24384b0` で第1章PA3件の取込・読込と開始操作、第2・3章P
 
 ### 使用手順
 
-1. 対象JSONを取得する。
+1. 対象JSONを取得する。保存時にファイル名の末尾が `.json` であることを確認する。iPhone等で拡張子が消えた場合は、一覧に表示されたファイル名に変更してから取り込む。恒久対策として、拡張子付きで保存できる専用ダウンロード方式を整備中。
 2. ゲームの「記録」で空いている手動保存枠を選択する。
 3. JSON取込・確認の後、同じ枠を読み込む。
 4. 表に記載の通常操作で章の進行またはPAを確認する。

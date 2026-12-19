@@ -3,14 +3,14 @@
 『星の届く場所』開発試遊版
 
 - [監督試遊版を起動（/develop/）](https://ymmtnk-sec-mail.github.io/shio-no-nai-hoshi-web/develop/)
-- 試遊用セーブ対応版 a3cfe1f
+- 試遊用セーブ対応版 e0d0f6d
 - [試遊用セーブのダウンロード](./playtest-saves/)
 
 タイトル右下のBuildを確認し、空いている手動枠に「JSON取込」で保存してください。
 第1〜3章の章末手前・PA全10件・修正確認用3件を、開始条件と操作手順付きで掲載しています。
 旧版のセーブはダウンロードページ下部にあります。
 
-## Build a3cfe1f の試遊用セーブ
+## Build e0d0f6d の試遊用セーブ
 
 ### 章末から試遊
 

@@ -1,0 +1,127 @@
+{
+  "chapter": 1,
+  "contentVersion": "pilot-1",
+  "disclosure": {
+    "forestName": true
+  },
+  "lineageId": "hoshi-rebuild",
+  "location": {
+    "facing": "west",
+    "map": "MAP-01-02",
+    "position": [
+      848.0,
+      336.0
+    ]
+  },
+  "party": {
+    "departed": [],
+    "members": [
+      "LEON",
+      "LYUNE"
+    ],
+    "temporary": [
+      "LYUNE"
+    ]
+  },
+  "playSeconds": 32,
+  "profile": "trial-chapter-1-3",
+  "progression": {
+    "events": {
+      "M01-01": {
+        "phase": 3
+      },
+      "M01-02": {
+        "dialogue_result": {
+          "choice_id": "",
+          "dialogue_id": "M01-02"
+        },
+        "phase": 3
+      },
+      "M01-03": {
+        "phase": 3
+      },
+      "M01-04": {
+        "dialogue_result": {
+          "choice_id": "distant",
+          "dialogue_id": "M01-04"
+        },
+        "phase": 3
+      }
+    },
+    "flags": {
+      "FLG-M01-01": true,
+      "FLG-M01-02": true,
+      "FLG-M01-03": true,
+      "FLG-M01-04": true
+    },
+    "observed": {
+      "OBJ-01-EXIT": true,
+      "OBJ-01-PATH": true,
+      "OBJ-01-SIGNAL": true
+    },
+    "transactions": {
+      "M01-01": [
+        "事故記録保持",
+        "アレン別艇離脱",
+        "アステリア無人着陸"
+      ],
+      "M01-02": [
+        "レオン初期状態確定",
+        "初期装備確定",
+        "端末記録初期化"
+      ],
+      "M01-03": [],
+      "M01-04": [
+        "レオン治療",
+        "リュネ一時加入",
+        "リュネ初期装備",
+        "地名開示",
+        "日誌更新",
+        "目的更新"
+      ]
+    }
+  },
+  "representative": "LEON",
+  "resources": {
+    "actors": {
+      "LEON": {
+        "arts": [],
+        "equipment": {
+          "weapon": "one-handed-sword",
+          "wear": "spacesuit"
+        },
+        "exp": 0.0,
+        "hp": "full",
+        "level": 1.0,
+        "mp": "full"
+      },
+      "LYUNE": {
+        "arts": [],
+        "equipment": {
+          "weapon": "staff",
+          "wear": "travel-clothes"
+        },
+        "exp": 0.0,
+        "hp": "full",
+        "level": 1.0,
+        "mp": "full"
+      }
+    },
+    "inventory": {
+      "IT-HEAL-01": 2
+    },
+    "keptRecords": [
+      "asteria-accident"
+    ],
+    "kind": "opening",
+    "money": null
+  },
+  "savedAt": "2026-12-18T06:06:02Z",
+  "schemaVersion": 1,
+  "settings": {
+    "encounterVersion": 1,
+    "seed": 3204390183,
+    "visitNumber": 0
+  },
+  "workId": "hoshi-no-todoku-basho"
+}

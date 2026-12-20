@@ -1,0 +1,598 @@
+{
+  "chapter": 3,
+  "chapterThree": {
+    "economy": {},
+    "flags": {
+      "CH03-START": true,
+      "city-guide": true
+    },
+    "journal": {},
+    "legacyBase": {
+      "chapter": 2,
+      "chapterTwo": {
+        "REWARD-BAT-02-01": true,
+        "REWARD-M02-02-EXP": true,
+        "REWARD-M02-04-EXP": true,
+        "REWARD-M02-07-EXP": true,
+        "REWARD-M02-09": true,
+        "REWARD-M02-11-EXP": true,
+        "ainaGuest": true,
+        "aquaticComplete": true,
+        "bridgeAsked": true,
+        "bridgeComplete": true,
+        "bridgeFlowRead": true,
+        "bridgeGaugeRead": true,
+        "bridgeSignRead": true,
+        "caveBoardRead": true,
+        "caveIntro": true,
+        "caveRegroup": true,
+        "clinicBedRead": true,
+        "clinicComplete": true,
+        "clinicGuideRead": true,
+        "clinicHerbsRead": true,
+        "clinicIntro": true,
+        "clinicKnown": true,
+        "detourOpen": true,
+        "deviceChannelRead": true,
+        "deviceInspected": true,
+        "deviceJointRead": true,
+        "gateClosed": true,
+        "gateDrainRead": true,
+        "gateGaugeRead": true,
+        "gateIntro": true,
+        "gateLoweredOnce": true,
+        "gatePlateRead": true,
+        "gateSupply": true,
+        "guided": true,
+        "intakeRead": true,
+        "irrigationIntroduced": true,
+        "lakeAdviceRead": true,
+        "lakeTownArrived": true,
+        "reachedVillage": true,
+        "signRead": true,
+        "sourceFlowRead": true,
+        "sourceIntro": true,
+        "sourceReturnRead": true,
+        "splitRead": true,
+        "villageWelcomed": true,
+        "waterKnown": true
+      },
+      "contentVersion": "pilot-1",
+      "disclosure": {
+        "forestName": true
+      },
+      "lineageId": "hoshi-rebuild",
+      "location": {
+        "facing": "north",
+        "map": "MAP-03-01",
+        "position": [
+          784.0,
+          1168.0
+        ]
+      },
+      "party": {
+        "departed": [],
+        "members": [
+          "LEON",
+          "LYUNE"
+        ],
+        "temporary": [
+          "LYUNE"
+        ]
+      },
+      "playSeconds": 527,
+      "profile": "trial-chapter-1-3",
+      "progression": {
+        "events": {
+          "M01-01": {
+            "phase": 3
+          },
+          "M01-02": {
+            "dialogue_result": {
+              "choice_id": "",
+              "dialogue_id": "M01-02"
+            },
+            "phase": 3
+          },
+          "M01-03": {
+            "phase": 3
+          },
+          "M01-04": {
+            "dialogue_result": {
+              "choice_id": "distant",
+              "dialogue_id": "M01-04"
+            },
+            "phase": 3
+          },
+          "M01-05": {
+            "phase": 3,
+            "victory": "TUT-01-01"
+          },
+          "M01-06": {
+            "dialogue_result": {
+              "choice_id": "",
+              "dialogue_id": "M01-06"
+            },
+            "phase": 3
+          },
+          "M01-07": {
+            "dialogue_result": {
+              "choice_id": "investigate",
+              "dialogue_id": "M01-07"
+            },
+            "phase": 3
+          },
+          "M01-08": {
+            "dialogue_result": {
+              "choice_id": "",
+              "dialogue_id": "M01-08"
+            },
+            "phase": 3
+          },
+          "M01-09": {
+            "dialogue_result": {
+              "choice_id": "",
+              "dialogue_id": "M01-09"
+            },
+            "phase": 3
+          },
+          "M01-10": {
+            "dialogue_result": {
+              "choice_id": "",
+              "dialogue_id": "M01-10"
+            },
+            "phase": 3
+          },
+          "M01-11": {
+            "dialogue_result": {
+              "choice_id": "guide",
+              "dialogue_id": "M01-11"
+            },
+            "phase": 3
+          }
+        },
+        "flags": {
+          "FLG-CH01-BOSS-SEEN": true,
+          "FLG-CH01-BOSS-SUPPLY": true,
+          "FLG-CH01-NORTH-OPEN": true,
+          "FLG-CH01-SHIP-DIAGNOSED": true,
+          "FLG-CH01-SHIP-SIGHTED": true,
+          "FLG-CH01-WATER-CALMED": true,
+          "FLG-CH01-WATER-GRASS": true,
+          "FLG-CH01-WATER-STONE": true,
+          "FLG-CHAPTER-01-CLEAR": true,
+          "FLG-M01-01": true,
+          "FLG-M01-02": true,
+          "FLG-M01-03": true,
+          "FLG-M01-04": true,
+          "FLG-M01-05": true,
+          "FLG-M01-06": true,
+          "FLG-M01-07": true,
+          "FLG-M01-08": true,
+          "FLG-M01-09": true,
+          "FLG-M01-10": true,
+          "FLG-M01-11": true,
+          "FLG-SHIP-FOUND": true
+        },
+        "observed": {
+          "OBJ-01-EXIT": true,
+          "OBJ-01-PATH": true,
+          "OBJ-01-SIGNAL": true,
+          "OBJ-01-WATER-GRASS": true,
+          "OBJ-01-WATER-STONE": true
+        },
+        "transactions": {
+          "M01-01": [
+            "事故記録保持",
+            "アレン別艇離脱",
+            "アステリア無人着陸"
+          ],
+          "M01-02": [
+            "レオン初期状態確定",
+            "初期装備確定",
+            "端末記録初期化"
+          ],
+          "M01-03": [],
+          "M01-04": [
+            "レオン治療",
+            "リュネ一時加入",
+            "リュネ初期装備",
+            "地名開示",
+            "日誌更新",
+            "目的更新"
+          ],
+          "M01-05": [
+            "TUT-01-01",
+            "EXP36"
+          ],
+          "M01-06": [
+            "MAP-01-06"
+          ],
+          "M01-07": [
+            "M01-07-preparation-120L"
+          ],
+          "M01-08": [
+            "EXP8"
+          ],
+          "M01-09": [
+            "merchant-thanks"
+          ],
+          "M01-10": [
+            "DIAG-POWER",
+            "DIAG-COMM",
+            "DIAG-DRIVE",
+            "DIAG-ALLEN"
+          ],
+          "M01-11": [
+            "EXP5",
+            "T01-FOREST-NORTH"
+          ],
+          "REWARD-BAT-01-01": [
+            "EXP30"
+          ],
+          "ch01-water-supply": [
+            "rest",
+            "minimum-stock"
+          ],
+          "ordinary-encounters": {
+            "escapes": 0,
+            "wins": {
+              "LEON": 5,
+              "LYUNE": 5
+            }
+          }
+        }
+      },
+      "representative": "LEON",
+      "resources": {
+        "actors": {
+          "LEON": {
+            "arts": [],
+            "equipment": {
+              "weapon": "one-handed-sword",
+              "wear": "spacesuit"
+            },
+            "exp": 20.0,
+            "hp": 124,
+            "level": 5.0,
+            "mp": 38
+          },
+          "LYUNE": {
+            "arts": [],
+            "equipment": {
+              "weapon": "staff",
+              "wear": "travel-clothes"
+            },
+            "exp": 20.0,
+            "hp": 56,
+            "level": 5.0,
+            "mp": 40
+          }
+        },
+        "inventory": {
+          "IT-HEAL-01": 3
+        },
+        "keptRecords": [
+          "asteria-accident",
+          "KEY-02-UNKNOWN-METAL"
+        ],
+        "kind": "opening",
+        "money": 390.0
+      },
+      "savedAt": "2026-12-18T06:15:54Z",
+      "schemaVersion": 1,
+      "settings": {
+        "encounterVersion": 1,
+        "seed": 3204390183,
+        "visitNumber": 4
+      },
+      "workId": "hoshi-no-todoku-basho"
+    },
+    "ordinary": {
+      "byKind": {
+        "ENC-CH03-GRASS-BEAST": {
+          "escapes": 0,
+          "furDiscarded": 0,
+          "furReceived": 0,
+          "winsByParty": {}
+        },
+        "ENC-CH03-WAREHOUSE-BEAST": {
+          "escapes": 0,
+          "furDiscarded": 0,
+          "furReceived": 0,
+          "winsByParty": {}
+        },
+        "legacy": {
+          "escapes": 0,
+          "furDiscarded": 0,
+          "furReceived": 0,
+          "winsByParty": {}
+        }
+      },
+      "lastCommitted": []
+    }
+  },
+  "chapterTwo": {
+    "REWARD-BAT-02-01": true,
+    "REWARD-M02-02-EXP": true,
+    "REWARD-M02-04-EXP": true,
+    "REWARD-M02-07-EXP": true,
+    "REWARD-M02-09": true,
+    "REWARD-M02-11-EXP": true,
+    "ainaGuest": true,
+    "aquaticComplete": true,
+    "bridgeAsked": true,
+    "bridgeComplete": true,
+    "bridgeFlowRead": true,
+    "bridgeGaugeRead": true,
+    "bridgeSignRead": true,
+    "caveBoardRead": true,
+    "caveIntro": true,
+    "caveRegroup": true,
+    "clinicBedRead": true,
+    "clinicComplete": true,
+    "clinicGuideRead": true,
+    "clinicHerbsRead": true,
+    "clinicIntro": true,
+    "clinicKnown": true,
+    "detourOpen": true,
+    "deviceChannelRead": true,
+    "deviceInspected": true,
+    "deviceJointRead": true,
+    "gateClosed": true,
+    "gateDrainRead": true,
+    "gateGaugeRead": true,
+    "gateIntro": true,
+    "gateLoweredOnce": true,
+    "gatePlateRead": true,
+    "gateSupply": true,
+    "guided": true,
+    "intakeRead": true,
+    "irrigationIntroduced": true,
+    "lakeAdviceRead": true,
+    "lakeTownArrived": true,
+    "reachedVillage": true,
+    "signRead": true,
+    "sourceFlowRead": true,
+    "sourceIntro": true,
+    "sourceReturnRead": true,
+    "splitRead": true,
+    "villageWelcomed": true,
+    "waterKnown": true
+  },
+  "contentVersion": "pilot-1-ch03",
+  "disclosure": {
+    "forestName": true
+  },
+  "lineageId": "hoshi-rebuild",
+  "location": {
+    "facing": "north",
+    "map": "MAP-03-04",
+    "position": [
+      336.0,
+      592.0
+    ]
+  },
+  "party": {
+    "departed": [],
+    "deployed": [
+      "LEON",
+      "LYUNE"
+    ],
+    "guest": "AINA",
+    "members": [
+      "LEON",
+      "LYUNE"
+    ],
+    "temporary": [
+      "LYUNE"
+    ]
+  },
+  "playSeconds": 552,
+  "profile": "trial-chapter-1-3",
+  "progression": {
+    "events": {
+      "M01-01": {
+        "phase": 3
+      },
+      "M01-02": {
+        "dialogue_result": {
+          "choice_id": "",
+          "dialogue_id": "M01-02"
+        },
+        "phase": 3
+      },
+      "M01-03": {
+        "phase": 3
+      },
+      "M01-04": {
+        "dialogue_result": {
+          "choice_id": "distant",
+          "dialogue_id": "M01-04"
+        },
+        "phase": 3
+      },
+      "M01-05": {
+        "phase": 3,
+        "victory": "TUT-01-01"
+      },
+      "M01-06": {
+        "dialogue_result": {
+          "choice_id": "",
+          "dialogue_id": "M01-06"
+        },
+        "phase": 3
+      },
+      "M01-07": {
+        "dialogue_result": {
+          "choice_id": "investigate",
+          "dialogue_id": "M01-07"
+        },
+        "phase": 3
+      },
+      "M01-08": {
+        "dialogue_result": {
+          "choice_id": "",
+          "dialogue_id": "M01-08"
+        },
+        "phase": 3
+      },
+      "M01-09": {
+        "dialogue_result": {
+          "choice_id": "",
+          "dialogue_id": "M01-09"
+        },
+        "phase": 3
+      },
+      "M01-10": {
+        "dialogue_result": {
+          "choice_id": "",
+          "dialogue_id": "M01-10"
+        },
+        "phase": 3
+      },
+      "M01-11": {
+        "dialogue_result": {
+          "choice_id": "guide",
+          "dialogue_id": "M01-11"
+        },
+        "phase": 3
+      }
+    },
+    "flags": {
+      "FLG-CH01-BOSS-SEEN": true,
+      "FLG-CH01-BOSS-SUPPLY": true,
+      "FLG-CH01-NORTH-OPEN": true,
+      "FLG-CH01-SHIP-DIAGNOSED": true,
+      "FLG-CH01-SHIP-SIGHTED": true,
+      "FLG-CH01-WATER-CALMED": true,
+      "FLG-CH01-WATER-GRASS": true,
+      "FLG-CH01-WATER-STONE": true,
+      "FLG-CHAPTER-01-CLEAR": true,
+      "FLG-M01-01": true,
+      "FLG-M01-02": true,
+      "FLG-M01-03": true,
+      "FLG-M01-04": true,
+      "FLG-M01-05": true,
+      "FLG-M01-06": true,
+      "FLG-M01-07": true,
+      "FLG-M01-08": true,
+      "FLG-M01-09": true,
+      "FLG-M01-10": true,
+      "FLG-M01-11": true,
+      "FLG-SHIP-FOUND": true
+    },
+    "observed": {
+      "OBJ-01-EXIT": true,
+      "OBJ-01-PATH": true,
+      "OBJ-01-SIGNAL": true,
+      "OBJ-01-WATER-GRASS": true,
+      "OBJ-01-WATER-STONE": true
+    },
+    "transactions": {
+      "M01-01": [
+        "事故記録保持",
+        "アレン別艇離脱",
+        "アステリア無人着陸"
+      ],
+      "M01-02": [
+        "レオン初期状態確定",
+        "初期装備確定",
+        "端末記録初期化"
+      ],
+      "M01-03": [],
+      "M01-04": [
+        "レオン治療",
+        "リュネ一時加入",
+        "リュネ初期装備",
+        "地名開示",
+        "日誌更新",
+        "目的更新"
+      ],
+      "M01-05": [
+        "TUT-01-01",
+        "EXP36"
+      ],
+      "M01-06": [
+        "MAP-01-06"
+      ],
+      "M01-07": [
+        "M01-07-preparation-120L"
+      ],
+      "M01-08": [
+        "EXP8"
+      ],
+      "M01-09": [
+        "merchant-thanks"
+      ],
+      "M01-10": [
+        "DIAG-POWER",
+        "DIAG-COMM",
+        "DIAG-DRIVE",
+        "DIAG-ALLEN"
+      ],
+      "M01-11": [
+        "EXP5",
+        "T01-FOREST-NORTH"
+      ],
+      "REWARD-BAT-01-01": [
+        "EXP30"
+      ],
+      "ch01-water-supply": [
+        "rest",
+        "minimum-stock"
+      ],
+      "ordinary-encounters": {
+        "escapes": 0,
+        "wins": {
+          "LEON": 5,
+          "LYUNE": 5
+        }
+      }
+    }
+  },
+  "representative": "LEON",
+  "resources": {
+    "actors": {
+      "LEON": {
+        "arts": [],
+        "equipment": {
+          "weapon": "one-handed-sword",
+          "wear": "spacesuit"
+        },
+        "exp": 20.0,
+        "hp": 124,
+        "level": 5.0,
+        "mp": 38
+      },
+      "LYUNE": {
+        "arts": [],
+        "equipment": {
+          "weapon": "staff",
+          "wear": "travel-clothes"
+        },
+        "exp": 20.0,
+        "hp": 56,
+        "level": 5.0,
+        "mp": 40
+      }
+    },
+    "inventory": {
+      "IT-HEAL-01": 3
+    },
+    "keptRecords": [
+      "asteria-accident",
+      "KEY-02-UNKNOWN-METAL"
+    ],
+    "kind": "opening",
+    "money": 390.0
+  },
+  "savedAt": "2026-12-18T06:16:19Z",
+  "schemaVersion": 2,
+  "settings": {
+    "encounterVersion": 1,
+    "seed": 3204390183,
+    "visitNumber": 4
+  },
+  "workId": "hoshi-no-todoku-basho"
+}

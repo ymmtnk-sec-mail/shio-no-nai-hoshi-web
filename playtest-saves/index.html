@@ -1,285 +1,99 @@
 <!doctype html>
-<html lang="ja">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>試遊用セーブのダウンロード｜星の届く場所</title>
-  <style>
-    :root { color-scheme: dark; font: 100% system-ui, sans-serif; }
-    body { margin: 0; color: #ecf2fc; background: #111a29; line-height: 1.65; }
-    main { max-width: 44rem; margin: auto; padding: 1.25rem clamp(1rem, 4vw, 2rem) 3rem; }
-    h1 { font-size: clamp(1.5rem, 5vw, 2rem); line-height: 1.3; }
-    h2 { margin-top: 2rem; font-size: 1.3rem; }
-    h3 { margin: 0 0 .25rem; font-size: 1.1rem; }
-    p { margin: .35rem 0 .8rem; }
-    ol { padding-left: 1.7rem; }
-    ul { list-style: none; margin: 0; padding: 0; }
-    ul li { margin: .6rem 0; padding: .8rem 1rem; background: #1b283b; border-radius: .5rem; scroll-margin-top: 1rem; }
-    a { color: #b2d9ff; }
-    a:focus-visible, li:target { outline: 2px solid #b2d9ff; outline-offset: 3px; }
-    .download { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .75rem; background: #233f60; border-radius: .35rem; overflow-wrap: anywhere; }
-  </style>
-</head>
-<body>
-  <main>
-    <h1>試遊用セーブのダウンロード</h1>
-    <p>『星の届く場所』開発試遊版 <strong>Build 377017c</strong></p>
-    <ol>
-      <li>「.json を保存」を押して、ファイルに保存します。</li>
-      <li><a href="../develop/">試遊版を起動</a>し、タイトル右下のBuildを確認します。</li>
-      <li>「つづきから」または「記録」で空いている手動枠を選びます。「JSON取込」からファイルを指定し、「実行する」の後に同じ枠を「読む」で開きます。</li>
-    </ol><section><h2>アレン再会の確認用（377017c）</h2><h3>1. 第6章・首都へ北進し、入町後も北へ</h3><a class="download" href="files/377017c/city.json" download="city.json">.json を保存</a>
-<h3>2. 第6章・正面の当直に話す</h3><a class="download" href="files/377017c/entry.json" download="entry.json">.json を保存</a>
-<h3>3. 第6章・搬出区画を北へ進む</h3><a class="download" href="files/377017c/vera.json" download="vera.json">.json を保存</a>
-<h3>4. 第7章・東へ進む</h3><a class="download" href="files/377017c/ridge.json" download="ridge.json">.json を保存</a>
-<h3>5. 第7章・正面の通信設備を調べる</h3><a class="download" href="files/377017c/contact.json" download="contact.json">.json を保存</a>
-</section>
-    <section><h2>各章の開始用セーブ</h2><p>前章末の記録です。読み込んでから下記の操作で次章へ進みます。大切な記録は上書きせず、空き枠をお使いください。</p><h3>第1章</h3><p><a href="../develop/">試遊版を起動</a>して「はじめから」を選びます。</p><h3 id="chapter-2">第2章</h3><p>北へ進み、移動を承認します。</p><a class="download" href="files/e3423a0/ch02-start.json" download="ch02-start.json">第2章開始用 .json を保存</a>
-<h3 id="chapter-3">第3章</h3><p>その場で決定し、案内板の選択肢から第3章へ進みます。</p><a class="download" href="files/e3423a0/ch03-start.json" download="ch03-start.json">第3章開始用 .json を保存</a>
-<h3 id="chapter-4">第4章</h3><p>東門から東へ進み、移動を承認します。</p><a class="download" href="files/35de547/east-solo.json" download="east-solo.json">第4章開始用 .json を保存</a>
-<h3 id="chapter-5">第5章</h3><p>東へ進み、「ベルクへ進みますか？」を承認します。</p><a class="download" href="files/e3423a0/ch05-start.json" download="ch05-start.json">第5章開始用 .json を保存</a>
-<h3 id="chapter-6">第6章</h3><p>北へ進み、「グランヴァルへ進みますか？」を承認します。</p><a class="download" href="files/e3423a0/ch06-start.json" download="ch06-start.json">第6章開始用 .json を保存</a>
-</section><section><h2>過去の修正確認用（a0661e8）</h2><ul>
-      <li id="ch03-recommend"><h3>#152 アイナ加入・おすすめ編成</h3><p>学院玄関。南へ進み、会話を送ります。</p><p>「おすすめ編成を確認」→「この編成にする」。加入案内に戻らず次の会話へ進みます。</p><a class="download" href="files/a0661e8/ch03-recommend.json" download="ch03-recommend.json">ch03-recommend.json を保存</a></li>
-      <li id="west-hill"><h3>#114 西街道から星見の丘</h3><p>西端の道の上寄りです。</p><p>そのまま左へ進むと星見の丘に移ります。</p><a class="download" href="files/a0661e8/west-hill.json" download="west-hill.json">west-hill.json を保存</a></li>
-      <li id="store-east"><h3>#114 保管室東口</h3><p>東口の下寄りです。</p><p>そのまま右へ進むと事務室に移ります。</p><a class="download" href="files/a0661e8/store-east.json" download="store-east.json">store-east.json を保存</a></li>
-      <li id="glen-north"><h3>#116 グレンの北側</h3><p>実験室で南向きに立っています。</p><p>移動せず「話す」または決定でグレンとの戦闘前の会話が始まります。</p><a class="download" href="files/a0661e8/glen-north.json" download="glen-north.json">glen-north.json を保存</a></li>
-    </ul></section>
-    <details><summary>過去のBuild dc1af2a 以前のセーブ</summary>
-    <section><h2>共通メニューの確認</h2><ul>
-      <li id="ch02-solo"><h3>第2章・リュネ単独出撃</h3><p>南門前。代表はレオン。</p><p>操作→出撃編成でレオンを追加。編成を確認して確定。両名同行の比較は下の第2章・南門到着前を使用。</p><a class="download" href="files/dc1af2a/ch02-solo.json" download="ch02-solo.json">ch02-solo.json を保存</a></li>
-      <li id="dc1af2a-ch03-recommend"><h3>第3章・推奨編成の直前</h3><p>学院玄関、アイナの正式加入前。</p><p>下へ進み会話後に「おすすめ編成を確認」→「戻る」→再度確認し「この編成にする」。加入後の自由な編成は下のPA03-01から。</p><a class="download" href="files/dc1af2a/ch03-recommend.json" download="ch03-recommend.json">ch03-recommend.json を保存</a></li>
-    </ul></section>
-    <section><h2>章末から試遊</h2><ul>
-      <li id="ch01-before-finale"><h3>第1章・章末の少し手前</h3><p>M01-10完了・再合流前</p><p>宿屋前でリュネに話しかけ、「道案内を頼む」を選びます。二人でマルク商店に入り、帳場で会話を進め、着替えと章末画面を確認します。</p><a class="download" href="files/dc1af2a/ch01-before-finale.json" download="ch01-before-finale.json">ch01-before-finale.json を保存</a></li>
-      <li id="ch02-before-south-gate"><h3>第2章・南門到着の少し手前</h3><p>M02-10完了・南門到着前</p><p>北街道の迂回路開通後。北へ進んで南門に入り、到着時の会話と章末の案内を進め、「城へ向かう（第3章へ）」を選ぶ。</p><a class="download" href="files/dc1af2a/ch02-before-south-gate.json" download="ch02-before-south-gate.json">ch02-before-south-gate.json を保存</a></li>
-      <li id="ch03-before-finale"><h3>第3章・章末の少し手前</h3><p>M03-13完了・出発相談前</p><p>施設入口から室内へ進み、出発の相談をする。章末を確認した後も探索を続けられます。</p><a class="download" href="files/dc1af2a/ch03-before-finale.json" download="ch03-before-finale.json">ch03-before-finale.json を保存</a></li>
-    </ul></section>
-    <section><h2>プライベートアクション</h2><ul>
-      <li id="pa01-01-before-lana"><h3>第1章 PA01-01 食堂</h3><p>M01-06完了・リュネ同行・PA未完了</p><p>ラナの帳場で決定→魚料理の話を聞く→味見する</p><a class="download" href="files/dc1af2a/PA01-01-before-lana.json" download="PA01-01-before-lana.json">PA01-01-before-lana.json を保存</a></li>
-      <li id="pa01-02-before-lamp"><h3>第1章 PA01-02 宿屋</h3><p>M01-08完了・リュネ同行・PA未完了</p><p>紋章灯を調べ、リュネに聞く</p><a class="download" href="files/dc1af2a/PA01-02-before-lamp.json" download="PA01-02-before-lamp.json">PA01-02-before-lamp.json を保存</a></li>
-      <li id="pa01-03-before-fish-stall"><h3>第1章 PA01-03 市場</h3><p>M01-06完了・リュネ同行・PA未完了</p><p>魚台で品定め後、ダリオと会話して会計</p><a class="download" href="files/dc1af2a/PA01-03-before-fish-stall.json" download="PA01-03-before-fish-stall.json">PA01-03-before-fish-stall.json を保存</a></li>
-      <li id="pa02-01-before"><h3>第2章 PA02-01 馬車と馬</h3><p>第2章・同行ゲスト加入済み・PA未完了</p><p>湖畔街道で車輪の跡を調べ、「馬車のことを聞く」を選ぶ。</p><a class="download" href="files/dc1af2a/pa02-01-before.json" download="pa02-01-before.json">pa02-01-before.json を保存</a></li>
-      <li id="pa02-02-before"><h3>第2章 PA02-02 温泉</h3><p>第2章・同行ゲスト加入済み・診療所案内の報酬確定・PA未完了</p><p>宿の待合の椅子を調べ、「話してみる」を選ぶ。</p><a class="download" href="files/dc1af2a/pa02-02-before.json" download="pa02-02-before.json">pa02-02-before.json を保存</a></li>
-      <li id="pa02-03-before"><h3>第2章 PA02-03 お茶</h3><p>第2章・同行ゲスト加入済み・診療所案内の報酬確定・PA未完了</p><p>湖畔の町でベンチを調べ、「お茶のことを聞く」を選ぶ。</p><a class="download" href="files/dc1af2a/pa02-03-before.json" download="pa02-03-before.json">pa02-03-before.json を保存</a></li>
-      <li id="pa03-01-before"><h3>第3章 PA03-01</h3><p>M03-05完了・PA未完了</p><p>学院の掲示物を調べる</p><a class="download" href="files/dc1af2a/pa03-01-before.json" download="pa03-01-before.json">pa03-01-before.json を保存</a></li>
-      <li id="pa03-02-before"><h3>第3章 PA03-02</h3><p>M03-05完了・PA未完了</p><p>甘味店の席を調べる</p><a class="download" href="files/dc1af2a/pa03-02-before.json" download="pa03-02-before.json">pa03-02-before.json を保存</a></li>
-      <li id="pa03-03-before"><h3>第3章 PA03-03</h3><p>M03-05完了・PA未完了</p><p>詰所の練習用木剣を調べる</p><a class="download" href="files/dc1af2a/pa03-03-before.json" download="pa03-03-before.json">pa03-03-before.json を保存</a></li>
-      <li id="pa03-04-before"><h3>第3章 PA03-04</h3><p>M03-07完了・PA未完了</p><p>見晴らし台の観察点を調べる</p><a class="download" href="files/dc1af2a/pa03-04-before.json" download="pa03-04-before.json">pa03-04-before.json を保存</a></li>
-    </ul></section>
-    <section><h2>今回の修正確認</h2><ul>
-      <li id="ch01-herbs-before-first-battle"><h3>第1章・薬草地からの帰り</h3><p>M01-04完了、同行済み、M01-05未発火</p><p>東の入口から本道を西へ進む。会話を進めると通常操作で初戦が始まる。</p><a class="download" href="files/dc1af2a/ch01-herbs-before-first-battle.json" download="ch01-herbs-before-first-battle.json">ch01-herbs-before-first-battle.json を保存</a></li>
-      <li id="ch03-palace-before-audience"><h3>第3章・謁見前</h3><p>謁見室入室済み、M03-01未確定</p><p>室内の本道を北へ進み、謁見を開始する。</p><a class="download" href="files/dc1af2a/ch03-palace-before-audience.json" download="ch03-palace-before-audience.json">ch03-palace-before-audience.json を保存</a></li>
-      <li id="ch03-palace-after-audience"><h3>第3章・謁見後</h3><p>M03-01確定、M03-02未確定</p><p>通路を南へ戻り、離脱方向の帯を横切る。加入の会話を確認する。</p><a class="download" href="files/dc1af2a/ch03-palace-after-audience.json" download="ch03-palace-after-audience.json">ch03-palace-after-audience.json を保存</a></li>
-    </ul></section>
-    <details><summary>過去のBuild 34e2bea 以前のセーブ</summary>
-    <section><h2>章末から試遊</h2><ul>
-      <li id="34e2bea-ch01-before-finale"><h3>第1章・章末の少し手前</h3><p>M01-10完了・再合流前</p><p>宿屋前でリュネに話しかけ、「道案内を頼む」を選びます。二人でマルク商店に入り、帳場で会話を進め、着替えと章末画面を確認します。</p><a class="download" href="files/34e2bea/ch01-before-finale.json" download="ch01-before-finale.json">ch01-before-finale.json を保存</a></li>
-      <li id="34e2bea-ch02-before-south-gate"><h3>第2章・南門到着の少し手前</h3><p>M02-10完了・南門到着前</p><p>北街道の迂回路開通後。北へ進んで南門に入り、到着時の会話と章末の案内を進め、「城へ向かう（第3章へ）」を選ぶ。</p><a class="download" href="files/34e2bea/ch02-before-south-gate.json" download="ch02-before-south-gate.json">ch02-before-south-gate.json を保存</a></li>
-      <li id="34e2bea-ch03-before-finale"><h3>第3章・章末の少し手前</h3><p>M03-13完了・出発相談前</p><p>施設入口から室内へ進み、出発の相談をする。章末を確認した後も探索を続けられます。</p><a class="download" href="files/34e2bea/ch03-before-finale.json" download="ch03-before-finale.json">ch03-before-finale.json を保存</a></li>
-    </ul></section>
-    <section><h2>プライベートアクション</h2><ul>
-      <li id="34e2bea-pa01-01-before-lana"><h3>第1章 PA01-01 食堂</h3><p>M01-06完了・リュネ同行・PA未完了</p><p>ラナの帳場で決定→魚料理の話を聞く→味見する</p><a class="download" href="files/34e2bea/PA01-01-before-lana.json" download="PA01-01-before-lana.json">PA01-01-before-lana.json を保存</a></li>
-      <li id="34e2bea-pa01-02-before-lamp"><h3>第1章 PA01-02 宿屋</h3><p>M01-08完了・リュネ同行・PA未完了</p><p>紋章灯を調べ、リュネに聞く</p><a class="download" href="files/34e2bea/PA01-02-before-lamp.json" download="PA01-02-before-lamp.json">PA01-02-before-lamp.json を保存</a></li>
-      <li id="34e2bea-pa01-03-before-fish-stall"><h3>第1章 PA01-03 市場</h3><p>M01-06完了・リュネ同行・PA未完了</p><p>魚台で品定め後、ダリオと会話して会計</p><a class="download" href="files/34e2bea/PA01-03-before-fish-stall.json" download="PA01-03-before-fish-stall.json">PA01-03-before-fish-stall.json を保存</a></li>
-      <li id="34e2bea-pa02-01-before"><h3>第2章 PA02-01 馬車と馬</h3><p>第2章・同行ゲスト加入済み・PA未完了</p><p>湖畔街道で車輪の跡を調べ、「馬車のことを聞く」を選ぶ。</p><a class="download" href="files/34e2bea/pa02-01-before.json" download="pa02-01-before.json">pa02-01-before.json を保存</a></li>
-      <li id="34e2bea-pa02-02-before"><h3>第2章 PA02-02 温泉</h3><p>第2章・同行ゲスト加入済み・診療所案内の報酬確定・PA未完了</p><p>宿の待合の椅子を調べ、「話してみる」を選ぶ。</p><a class="download" href="files/34e2bea/pa02-02-before.json" download="pa02-02-before.json">pa02-02-before.json を保存</a></li>
-      <li id="34e2bea-pa02-03-before"><h3>第2章 PA02-03 お茶</h3><p>第2章・同行ゲスト加入済み・診療所案内の報酬確定・PA未完了</p><p>湖畔の町でベンチを調べ、「お茶のことを聞く」を選ぶ。</p><a class="download" href="files/34e2bea/pa02-03-before.json" download="pa02-03-before.json">pa02-03-before.json を保存</a></li>
-      <li id="34e2bea-pa03-01-before"><h3>第3章 PA03-01</h3><p>M03-05完了・PA未完了</p><p>学院の掲示物を調べる</p><a class="download" href="files/34e2bea/pa03-01-before.json" download="pa03-01-before.json">pa03-01-before.json を保存</a></li>
-      <li id="34e2bea-pa03-02-before"><h3>第3章 PA03-02</h3><p>M03-05完了・PA未完了</p><p>甘味店の席を調べる</p><a class="download" href="files/34e2bea/pa03-02-before.json" download="pa03-02-before.json">pa03-02-before.json を保存</a></li>
-      <li id="34e2bea-pa03-03-before"><h3>第3章 PA03-03</h3><p>M03-05完了・PA未完了</p><p>詰所の練習用木剣を調べる</p><a class="download" href="files/34e2bea/pa03-03-before.json" download="pa03-03-before.json">pa03-03-before.json を保存</a></li>
-      <li id="34e2bea-pa03-04-before"><h3>第3章 PA03-04</h3><p>M03-07完了・PA未完了</p><p>見晴らし台の観察点を調べる</p><a class="download" href="files/34e2bea/pa03-04-before.json" download="pa03-04-before.json">pa03-04-before.json を保存</a></li>
-    </ul></section>
-    <section><h2>今回の修正確認</h2><ul>
-      <li id="34e2bea-ch01-herbs-before-first-battle"><h3>第1章・薬草地からの帰り</h3><p>M01-04完了、同行済み、M01-05未発火</p><p>東の入口から本道を西へ進む。会話を進めると通常操作で初戦が始まる。</p><a class="download" href="files/34e2bea/ch01-herbs-before-first-battle.json" download="ch01-herbs-before-first-battle.json">ch01-herbs-before-first-battle.json を保存</a></li>
-      <li id="34e2bea-ch03-palace-before-audience"><h3>第3章・謁見前</h3><p>謁見室入室済み、M03-01未確定</p><p>室内の本道を北へ進み、謁見を開始する。</p><a class="download" href="files/34e2bea/ch03-palace-before-audience.json" download="ch03-palace-before-audience.json">ch03-palace-before-audience.json を保存</a></li>
-      <li id="34e2bea-ch03-palace-after-audience"><h3>第3章・謁見後</h3><p>M03-01確定、M03-02未確定</p><p>通路を南へ戻り、離脱方向の帯を横切る。加入の会話を確認する。</p><a class="download" href="files/34e2bea/ch03-palace-after-audience.json" download="ch03-palace-after-audience.json">ch03-palace-after-audience.json を保存</a></li>
-    </ul></section>
-    <details><summary>過去のBuild 4369870 以前のセーブ</summary>
-    <section><h2>章末から試遊</h2><ul>
-      <li id="4369870-ch01-before-finale"><h3>第1章・章末の少し手前</h3><p>M01-10完了・再合流前</p><p>宿屋前でリュネに話しかけ、「道案内を頼む」を選びます。二人でマルク商店に入り、帳場で会話を進め、着替えと章末画面を確認します。</p><a class="download" href="files/4369870/ch01-before-finale.json" download="ch01-before-finale.json">ch01-before-finale.json を保存</a></li>
-      <li id="4369870-ch02-before-south-gate"><h3>第2章・南門到着の少し手前</h3><p>M02-10完了・南門到着前</p><p>北街道の迂回路開通後。北へ進んで南門に入り、到着時の会話と章末の案内を進め、「城へ向かう（第3章へ）」を選ぶ。</p><a class="download" href="files/4369870/ch02-before-south-gate.json" download="ch02-before-south-gate.json">ch02-before-south-gate.json を保存</a></li>
-      <li id="4369870-ch03-before-finale"><h3>第3章・章末の少し手前</h3><p>M03-13完了・出発相談前</p><p>施設入口から室内へ進み、出発の相談をする。章末を確認した後も探索を続けられます。</p><a class="download" href="files/4369870/ch03-before-finale.json" download="ch03-before-finale.json">ch03-before-finale.json を保存</a></li>
-    </ul></section>
-    <section><h2>プライベートアクション</h2><ul>
-      <li id="4369870-pa01-01-before-lana"><h3>第1章 PA01-01 食堂</h3><p>M01-06完了・リュネ同行・PA未完了</p><p>ラナの帳場で決定→魚料理の話を聞く→味見する</p><a class="download" href="files/4369870/PA01-01-before-lana.json" download="PA01-01-before-lana.json">PA01-01-before-lana.json を保存</a></li>
-      <li id="4369870-pa01-02-before-lamp"><h3>第1章 PA01-02 宿屋</h3><p>M01-08完了・リュネ同行・PA未完了</p><p>紋章灯を調べ、リュネに聞く</p><a class="download" href="files/4369870/PA01-02-before-lamp.json" download="PA01-02-before-lamp.json">PA01-02-before-lamp.json を保存</a></li>
-      <li id="4369870-pa01-03-before-fish-stall"><h3>第1章 PA01-03 市場</h3><p>M01-06完了・リュネ同行・PA未完了</p><p>魚台で品定め後、ダリオと会話して会計</p><a class="download" href="files/4369870/PA01-03-before-fish-stall.json" download="PA01-03-before-fish-stall.json">PA01-03-before-fish-stall.json を保存</a></li>
-      <li id="4369870-pa02-01-before"><h3>第2章 PA02-01 馬車と馬</h3><p>第2章・同行ゲスト加入済み・PA未完了</p><p>湖畔街道で車輪の跡を調べ、「馬車のことを聞く」を選ぶ。</p><a class="download" href="files/4369870/pa02-01-before.json" download="pa02-01-before.json">pa02-01-before.json を保存</a></li>
-      <li id="4369870-pa02-02-before"><h3>第2章 PA02-02 温泉</h3><p>第2章・同行ゲスト加入済み・診療所案内の報酬確定・PA未完了</p><p>宿の待合の椅子を調べ、「話してみる」を選ぶ。</p><a class="download" href="files/4369870/pa02-02-before.json" download="pa02-02-before.json">pa02-02-before.json を保存</a></li>
-      <li id="4369870-pa02-03-before"><h3>第2章 PA02-03 お茶</h3><p>第2章・同行ゲスト加入済み・診療所案内の報酬確定・PA未完了</p><p>湖畔の町でベンチを調べ、「お茶のことを聞く」を選ぶ。</p><a class="download" href="files/4369870/pa02-03-before.json" download="pa02-03-before.json">pa02-03-before.json を保存</a></li>
-      <li id="4369870-pa03-01-before"><h3>第3章 PA03-01</h3><p>M03-05完了・PA未完了</p><p>学院の掲示物を調べる</p><a class="download" href="files/4369870/pa03-01-before.json" download="pa03-01-before.json">pa03-01-before.json を保存</a></li>
-      <li id="4369870-pa03-02-before"><h3>第3章 PA03-02</h3><p>M03-05完了・PA未完了</p><p>甘味店の席を調べる</p><a class="download" href="files/4369870/pa03-02-before.json" download="pa03-02-before.json">pa03-02-before.json を保存</a></li>
-      <li id="4369870-pa03-03-before"><h3>第3章 PA03-03</h3><p>M03-05完了・PA未完了</p><p>詰所の練習用木剣を調べる</p><a class="download" href="files/4369870/pa03-03-before.json" download="pa03-03-before.json">pa03-03-before.json を保存</a></li>
-      <li id="4369870-pa03-04-before"><h3>第3章 PA03-04</h3><p>M03-07完了・PA未完了</p><p>見晴らし台の観察点を調べる</p><a class="download" href="files/4369870/pa03-04-before.json" download="pa03-04-before.json">pa03-04-before.json を保存</a></li>
-    </ul></section>
-    <section><h2>今回の修正確認</h2><ul>
-      <li id="4369870-ch01-herbs-before-first-battle"><h3>第1章・薬草地からの帰り</h3><p>M01-04完了、同行済み、M01-05未発火</p><p>東の入口から本道を西へ進む。会話を進めると通常操作で初戦が始まる。</p><a class="download" href="files/4369870/ch01-herbs-before-first-battle.json" download="ch01-herbs-before-first-battle.json">ch01-herbs-before-first-battle.json を保存</a></li>
-      <li id="4369870-ch03-palace-before-audience"><h3>第3章・謁見前</h3><p>謁見室入室済み、M03-01未確定</p><p>室内の本道を北へ進み、謁見を開始する。</p><a class="download" href="files/4369870/ch03-palace-before-audience.json" download="ch03-palace-before-audience.json">ch03-palace-before-audience.json を保存</a></li>
-      <li id="4369870-ch03-palace-after-audience"><h3>第3章・謁見後</h3><p>M03-01確定、M03-02未確定</p><p>通路を南へ戻り、離脱方向の帯を横切る。加入の会話を確認する。</p><a class="download" href="files/4369870/ch03-palace-after-audience.json" download="ch03-palace-after-audience.json">ch03-palace-after-audience.json を保存</a></li>
-    </ul></section>
-    <details><summary>過去のBuild e0d0f6d 以前のセーブ</summary>
-    <section><h2>章末から試遊</h2><ul>
-      <li id="e0d0f6d-ch01-before-finale"><h3>第1章・章末の少し手前</h3><p>M01-10完了・再合流前</p><p>宿屋前でリュネに話しかけ、「道案内を頼む」を選びます。二人でマルク商店に入り、帳場で会話を進め、着替えと章末画面を確認します。</p><a class="download" href="files/e0d0f6d/ch01-before-finale.json" download="ch01-before-finale.json">ch01-before-finale.json を保存</a></li>
-      <li id="e0d0f6d-ch02-before-south-gate"><h3>第2章・南門到着の少し手前</h3><p>M02-10完了・南門到着前</p><p>北街道の迂回路開通後。北へ進んで南門に入り、到着時の会話と章末の案内を進め、「城へ向かう（第3章へ）」を選ぶ。</p><a class="download" href="files/e0d0f6d/ch02-before-south-gate.json" download="ch02-before-south-gate.json">ch02-before-south-gate.json を保存</a></li>
-      <li id="e0d0f6d-ch03-before-finale"><h3>第3章・章末の少し手前</h3><p>M03-13完了・出発相談前</p><p>施設入口から室内へ進み、出発の相談をする。章末を確認した後も探索を続けられます。</p><a class="download" href="files/e0d0f6d/ch03-before-finale.json" download="ch03-before-finale.json">ch03-before-finale.json を保存</a></li>
-    </ul></section>
-    <section><h2>プライベートアクション</h2><ul>
-      <li id="e0d0f6d-pa01-01-before-lana"><h3>第1章 PA01-01 食堂</h3><p>M01-06完了・リュネ同行・PA未完了</p><p>ラナの帳場で決定→魚料理の話を聞く→味見する</p><a class="download" href="files/e0d0f6d/PA01-01-before-lana.json" download="PA01-01-before-lana.json">PA01-01-before-lana.json を保存</a></li>
-      <li id="e0d0f6d-pa01-02-before-lamp"><h3>第1章 PA01-02 宿屋</h3><p>M01-08完了・リュネ同行・PA未完了</p><p>紋章灯を調べ、リュネに聞く</p><a class="download" href="files/e0d0f6d/PA01-02-before-lamp.json" download="PA01-02-before-lamp.json">PA01-02-before-lamp.json を保存</a></li>
-      <li id="e0d0f6d-pa01-03-before-fish-stall"><h3>第1章 PA01-03 市場</h3><p>M01-06完了・リュネ同行・PA未完了</p><p>魚台で品定め後、ダリオと会話して会計</p><a class="download" href="files/e0d0f6d/PA01-03-before-fish-stall.json" download="PA01-03-before-fish-stall.json">PA01-03-before-fish-stall.json を保存</a></li>
-      <li id="e0d0f6d-pa02-01-before"><h3>第2章 PA02-01 馬車と馬</h3><p>第2章・同行ゲスト加入済み・PA未完了</p><p>湖畔街道で車輪の跡を調べ、「馬車のことを聞く」を選ぶ。</p><a class="download" href="files/e0d0f6d/pa02-01-before.json" download="pa02-01-before.json">pa02-01-before.json を保存</a></li>
-      <li id="e0d0f6d-pa02-02-before"><h3>第2章 PA02-02 温泉</h3><p>第2章・同行ゲスト加入済み・診療所案内の報酬確定・PA未完了</p><p>宿の待合の椅子を調べ、「話してみる」を選ぶ。</p><a class="download" href="files/e0d0f6d/pa02-02-before.json" download="pa02-02-before.json">pa02-02-before.json を保存</a></li>
-      <li id="e0d0f6d-pa02-03-before"><h3>第2章 PA02-03 お茶</h3><p>第2章・同行ゲスト加入済み・診療所案内の報酬確定・PA未完了</p><p>湖畔の町でベンチを調べ、「お茶のことを聞く」を選ぶ。</p><a class="download" href="files/e0d0f6d/pa02-03-before.json" download="pa02-03-before.json">pa02-03-before.json を保存</a></li>
-      <li id="e0d0f6d-pa03-01-before"><h3>第3章 PA03-01</h3><p>M03-05完了・PA未完了</p><p>学院の掲示物を調べる</p><a class="download" href="files/e0d0f6d/pa03-01-before.json" download="pa03-01-before.json">pa03-01-before.json を保存</a></li>
-      <li id="e0d0f6d-pa03-02-before"><h3>第3章 PA03-02</h3><p>M03-05完了・PA未完了</p><p>甘味店の席を調べる</p><a class="download" href="files/e0d0f6d/pa03-02-before.json" download="pa03-02-before.json">pa03-02-before.json を保存</a></li>
-      <li id="e0d0f6d-pa03-03-before"><h3>第3章 PA03-03</h3><p>M03-05完了・PA未完了</p><p>詰所の練習用木剣を調べる</p><a class="download" href="files/e0d0f6d/pa03-03-before.json" download="pa03-03-before.json">pa03-03-before.json を保存</a></li>
-      <li id="e0d0f6d-pa03-04-before"><h3>第3章 PA03-04</h3><p>M03-07完了・PA未完了</p><p>見晴らし台の観察点を調べる</p><a class="download" href="files/e0d0f6d/pa03-04-before.json" download="pa03-04-before.json">pa03-04-before.json を保存</a></li>
-    </ul></section>
-    <section><h2>今回の修正確認</h2><ul>
-      <li id="e0d0f6d-ch01-herbs-before-first-battle"><h3>第1章・薬草地からの帰り</h3><p>M01-04完了、同行済み、M01-05未発火</p><p>東の入口から本道を西へ進む。会話を進めると通常操作で初戦が始まる。</p><a class="download" href="files/e0d0f6d/ch01-herbs-before-first-battle.json" download="ch01-herbs-before-first-battle.json">ch01-herbs-before-first-battle.json を保存</a></li>
-      <li id="e0d0f6d-ch03-palace-before-audience"><h3>第3章・謁見前</h3><p>謁見室入室済み、M03-01未確定</p><p>室内の本道を北へ進み、謁見を開始する。</p><a class="download" href="files/e0d0f6d/ch03-palace-before-audience.json" download="ch03-palace-before-audience.json">ch03-palace-before-audience.json を保存</a></li>
-      <li id="e0d0f6d-ch03-palace-after-audience"><h3>第3章・謁見後</h3><p>M03-01確定、M03-02未確定</p><p>通路を南へ戻り、離脱方向の帯を横切る。加入の会話を確認する。</p><a class="download" href="files/e0d0f6d/ch03-palace-after-audience.json" download="ch03-palace-after-audience.json">ch03-palace-after-audience.json を保存</a></li>
-    </ul></section>
-    <details><summary>過去のBuild a3cfe1f 以前のセーブ</summary>
-    <section><h2>章末から試遊</h2><ul>
-      <li id="a3cfe1f-ch01-before-finale"><h3>第1章・章末の少し手前</h3><p>M01-10完了・再合流前</p><p>港町リーヴェでリュネに話しかけ、道案内を頼む。章末画面で「続ける」を選び、北へ出て森の北口から第2章へ進む。</p><a class="download" href="files/a3cfe1f/ch01-before-finale.json" download="ch01-before-finale.json">ch01-before-finale.json を保存</a></li>
-      <li id="a3cfe1f-ch02-before-south-gate"><h3>第2章・南門到着の少し手前</h3><p>M02-10完了・南門到着前</p><p>北街道の迂回路開通後。北へ進んで南門に入り、到着時の会話と章末の案内を進め、「城へ向かう（第3章へ）」を選ぶ。</p><a class="download" href="files/a3cfe1f/ch02-before-south-gate.json" download="ch02-before-south-gate.json">ch02-before-south-gate.json を保存</a></li>
-      <li id="a3cfe1f-ch03-before-finale"><h3>第3章・章末の少し手前</h3><p>M03-13完了・出発相談前</p><p>施設入口から室内へ進み、出発の相談をする。章末を確認した後も探索を続けられます。</p><a class="download" href="files/a3cfe1f/ch03-before-finale.json" download="ch03-before-finale.json">ch03-before-finale.json を保存</a></li>
-    </ul></section>
-    <section><h2>プライベートアクション</h2><ul>
-      <li id="a3cfe1f-pa01-01-before-lana"><h3>第1章 PA01-01 食堂</h3><p>M01-06完了・リュネ同行・PA未完了</p><p>ラナの帳場で決定→魚料理の話を聞く→味見する</p><a class="download" href="files/a3cfe1f/PA01-01-before-lana.json" download="PA01-01-before-lana.json">PA01-01-before-lana.json を保存</a></li>
-      <li id="a3cfe1f-pa01-02-before-lamp"><h3>第1章 PA01-02 宿屋</h3><p>M01-08完了・リュネ同行・PA未完了</p><p>紋章灯を調べ、リュネに聞く</p><a class="download" href="files/a3cfe1f/PA01-02-before-lamp.json" download="PA01-02-before-lamp.json">PA01-02-before-lamp.json を保存</a></li>
-      <li id="a3cfe1f-pa01-03-before-fish-stall"><h3>第1章 PA01-03 市場</h3><p>M01-06完了・リュネ同行・PA未完了</p><p>魚台で品定め後、ダリオと会話して会計</p><a class="download" href="files/a3cfe1f/PA01-03-before-fish-stall.json" download="PA01-03-before-fish-stall.json">PA01-03-before-fish-stall.json を保存</a></li>
-      <li id="a3cfe1f-pa02-01-before"><h3>第2章 PA02-01 馬車と馬</h3><p>第2章・同行ゲスト加入済み・PA未完了</p><p>湖畔街道で車輪の跡を調べ、「馬車のことを聞く」を選ぶ。</p><a class="download" href="files/a3cfe1f/pa02-01-before.json" download="pa02-01-before.json">pa02-01-before.json を保存</a></li>
-      <li id="a3cfe1f-pa02-02-before"><h3>第2章 PA02-02 温泉</h3><p>第2章・同行ゲスト加入済み・診療所案内の報酬確定・PA未完了</p><p>宿の待合の椅子を調べ、「話してみる」を選ぶ。</p><a class="download" href="files/a3cfe1f/pa02-02-before.json" download="pa02-02-before.json">pa02-02-before.json を保存</a></li>
-      <li id="a3cfe1f-pa02-03-before"><h3>第2章 PA02-03 お茶</h3><p>第2章・同行ゲスト加入済み・診療所案内の報酬確定・PA未完了</p><p>湖畔の町でベンチを調べ、「お茶のことを聞く」を選ぶ。</p><a class="download" href="files/a3cfe1f/pa02-03-before.json" download="pa02-03-before.json">pa02-03-before.json を保存</a></li>
-      <li id="a3cfe1f-pa03-01-before"><h3>第3章 PA03-01</h3><p>M03-05完了・PA未完了</p><p>学院の掲示物を調べる</p><a class="download" href="files/a3cfe1f/pa03-01-before.json" download="pa03-01-before.json">pa03-01-before.json を保存</a></li>
-      <li id="a3cfe1f-pa03-02-before"><h3>第3章 PA03-02</h3><p>M03-05完了・PA未完了</p><p>甘味店の席を調べる</p><a class="download" href="files/a3cfe1f/pa03-02-before.json" download="pa03-02-before.json">pa03-02-before.json を保存</a></li>
-      <li id="a3cfe1f-pa03-03-before"><h3>第3章 PA03-03</h3><p>M03-05完了・PA未完了</p><p>詰所の練習用木剣を調べる</p><a class="download" href="files/a3cfe1f/pa03-03-before.json" download="pa03-03-before.json">pa03-03-before.json を保存</a></li>
-      <li id="a3cfe1f-pa03-04-before"><h3>第3章 PA03-04</h3><p>M03-07完了・PA未完了</p><p>見晴らし台の観察点を調べる</p><a class="download" href="files/a3cfe1f/pa03-04-before.json" download="pa03-04-before.json">pa03-04-before.json を保存</a></li>
-    </ul></section>
-    <section><h2>今回の修正確認</h2><ul>
-      <li id="a3cfe1f-ch01-herbs-before-first-battle"><h3>第1章・薬草地からの帰り</h3><p>M01-04完了、同行済み、M01-05未発火</p><p>東の入口から本道を西へ進む。会話を進めると通常操作で初戦が始まる。</p><a class="download" href="files/a3cfe1f/ch01-herbs-before-first-battle.json" download="ch01-herbs-before-first-battle.json">ch01-herbs-before-first-battle.json を保存</a></li>
-      <li id="a3cfe1f-ch03-palace-before-audience"><h3>第3章・謁見前</h3><p>謁見室入室済み、M03-01未確定</p><p>室内の本道を北へ進み、謁見を開始する。</p><a class="download" href="files/a3cfe1f/ch03-palace-before-audience.json" download="ch03-palace-before-audience.json">ch03-palace-before-audience.json を保存</a></li>
-      <li id="a3cfe1f-ch03-palace-after-audience"><h3>第3章・謁見後</h3><p>M03-01確定、M03-02未確定</p><p>通路を南へ戻り、離脱方向の帯を横切る。加入の会話を確認する。</p><a class="download" href="files/a3cfe1f/ch03-palace-after-audience.json" download="ch03-palace-after-audience.json">ch03-palace-after-audience.json を保存</a></li>
-    </ul></section>
-    <details><summary>過去のBuild d9373e7と24384b0用セーブ</summary>
-    <section><h2>章末から試遊</h2><ul>
-        <li id="d9373e7-ch01-before-finale"><h3>第1章・章末の少し手前</h3><p>M01-10完了・再合流前</p><p>港町リーヴェでリュネに話しかけ、道案内を頼む。章末画面で「続ける」を選び、北へ出て森の北口から第2章へ進む。</p><a class="download" href="files/d9373e7/ch01-before-finale.json" download="ch01-before-finale.json">ch01-before-finale.json を保存</a></li>
-        <li id="d9373e7-ch02-before-south-gate"><h3>第2章・南門到着の少し手前</h3><p>M02-10完了・南門到着前</p><p>北街道の迂回路開通後。北へ進んで南門に入り、到着時の会話と章末の案内を進め、「城へ向かう（第3章へ）」を選ぶ。</p><a class="download" href="files/d9373e7/ch02-before-south-gate.json" download="ch02-before-south-gate.json">ch02-before-south-gate.json を保存</a></li>
-        <li id="d9373e7-ch03-before-finale"><h3>第3章・章末の少し手前</h3><p>M03-13完了・出発相談前</p><p>施設入口から室内へ進み、出発の相談をする。章末を確認した後も探索を続けられます。</p><a class="download" href="files/d9373e7/ch03-before-finale.json" download="ch03-before-finale.json">ch03-before-finale.json を保存</a></li>
-    </ul></section>
-    <section><h2>プライベートアクション</h2><ul>
-        <li id="d9373e7-pa01-01-before-lana"><h3>第1章 PA01-01 食堂</h3><p>M01-06完了・リュネ同行・PA未完了</p><p>ラナの帳場で決定→魚料理の話を聞く→味見する</p><a class="download" href="files/d9373e7/PA01-01-before-lana.json" download="PA01-01-before-lana.json">PA01-01-before-lana.json を保存</a></li>
-        <li id="d9373e7-pa01-02-before-lamp"><h3>第1章 PA01-02 宿屋</h3><p>M01-08完了・リュネ同行・PA未完了</p><p>紋章灯を調べ、リュネに聞く</p><a class="download" href="files/d9373e7/PA01-02-before-lamp.json" download="PA01-02-before-lamp.json">PA01-02-before-lamp.json を保存</a></li>
-        <li id="d9373e7-pa01-03-before-fish-stall"><h3>第1章 PA01-03 市場</h3><p>M01-06完了・リュネ同行・PA未完了</p><p>魚台で品定め後、ダリオと会話して会計</p><a class="download" href="files/d9373e7/PA01-03-before-fish-stall.json" download="PA01-03-before-fish-stall.json">PA01-03-before-fish-stall.json を保存</a></li>
-        <li id="d9373e7-pa02-01-before"><h3>第2章 PA02-01 馬車と馬</h3><p>第2章・同行ゲスト加入済み・PA未完了</p><p>湖畔街道で車輪の跡を調べ、「馬車のことを聞く」を選ぶ。</p><a class="download" href="files/d9373e7/pa02-01-before.json" download="pa02-01-before.json">pa02-01-before.json を保存</a></li>
-        <li id="d9373e7-pa02-02-before"><h3>第2章 PA02-02 温泉</h3><p>第2章・同行ゲスト加入済み・診療所案内の報酬確定・PA未完了</p><p>宿の待合の椅子を調べ、「話してみる」を選ぶ。</p><a class="download" href="files/d9373e7/pa02-02-before.json" download="pa02-02-before.json">pa02-02-before.json を保存</a></li>
-        <li id="d9373e7-pa02-03-before"><h3>第2章 PA02-03 お茶</h3><p>第2章・同行ゲスト加入済み・診療所案内の報酬確定・PA未完了</p><p>湖畔の町でベンチを調べ、「お茶のことを聞く」を選ぶ。</p><a class="download" href="files/d9373e7/pa02-03-before.json" download="pa02-03-before.json">pa02-03-before.json を保存</a></li>
-        <li id="d9373e7-pa03-01-before"><h3>第3章 PA03-01</h3><p>M03-05完了・PA未完了</p><p>学院の掲示物を調べる</p><a class="download" href="files/d9373e7/pa03-01-before.json" download="pa03-01-before.json">pa03-01-before.json を保存</a></li>
-        <li id="d9373e7-pa03-02-before"><h3>第3章 PA03-02</h3><p>M03-05完了・PA未完了</p><p>甘味店の席を調べる</p><a class="download" href="files/d9373e7/pa03-02-before.json" download="pa03-02-before.json">pa03-02-before.json を保存</a></li>
-        <li id="d9373e7-pa03-03-before"><h3>第3章 PA03-03</h3><p>M03-05完了・PA未完了</p><p>詰所の練習用木剣を調べる</p><a class="download" href="files/d9373e7/pa03-03-before.json" download="pa03-03-before.json">pa03-03-before.json を保存</a></li>
-        <li id="d9373e7-pa03-04-before"><h3>第3章 PA03-04</h3><p>M03-07完了・PA未完了</p><p>見晴らし台の観察点を調べる</p><a class="download" href="files/d9373e7/pa03-04-before.json" download="pa03-04-before.json">pa03-04-before.json を保存</a></li>
-    </ul></section>
-    <details><summary>過去のBuild 24384b0 用セーブ</summary>
-<section>
-      <h2>章末から試遊</h2>
-      <ul>
-        <li id="old-ch01-before-finale">
-          <h3>第1章・章末の少し手前</h3>
-          <p>港町リーヴェでリュネに話しかけ、道案内を頼む。章末画面で「続ける」を選び、北へ出て森の北口から第2章へ進む。</p>
-          <a class="download" href="files/24384b0/ch01-before-finale.json" download="ch01-before-finale.json">ch01-before-finale.json を保存</a>
-        </li>
-        <li id="old-ch02-before-south-gate">
-          <h3>第2章・南門到着の少し手前</h3>
-          <p>北街道の迂回路開通後。北へ進んで南門に入り、到着時の会話と章末の案内を進め、「城へ向かう（第3章へ）」を選ぶ。</p>
-          <a class="download" href="files/24384b0/ch02-before-south-gate.json" download="ch02-before-south-gate.json">ch02-before-south-gate.json を保存</a>
-        </li>
-      </ul>
-    </section>
-    <section>
-      <h2>プライベートアクション</h2>
-      <ul>
-        <li id="old-pa01-01-before-lana">
-          <h3>第1章 PA01-01 食堂</h3>
-          <p>ラナの帳場で決定→魚料理の話を聞く→味見する</p>
-          <a class="download" href="files/24384b0/PA01-01-before-lana.json" download="PA01-01-before-lana.json">PA01-01-before-lana.json を保存</a>
-        </li>
-        <li id="old-pa01-02-before-lamp">
-          <h3>第1章 PA01-02 宿屋</h3>
-          <p>紋章灯を調べ、リュネに聞く</p>
-          <a class="download" href="files/24384b0/PA01-02-before-lamp.json" download="PA01-02-before-lamp.json">PA01-02-before-lamp.json を保存</a>
-        </li>
-        <li id="old-pa01-03-before-fish-stall">
-          <h3>第1章 PA01-03 市場</h3>
-          <p>魚台で品定め後、ダリオと会話して会計</p>
-          <a class="download" href="files/24384b0/PA01-03-before-fish-stall.json" download="PA01-03-before-fish-stall.json">PA01-03-before-fish-stall.json を保存</a>
-        </li>
-        <li id="old-pa02-01-before">
-          <h3>第2章 PA02-01 馬車と馬</h3>
-          <p>湖畔街道で車輪の跡を調べ、「馬車のことを聞く」を選ぶ。</p>
-          <a class="download" href="files/24384b0/pa02-01-before.json" download="pa02-01-before.json">pa02-01-before.json を保存</a>
-        </li>
-        <li id="old-pa02-02-before">
-          <h3>第2章 PA02-02 温泉</h3>
-          <p>宿の待合の椅子を調べ、「話してみる」を選ぶ。</p>
-          <a class="download" href="files/24384b0/pa02-02-before.json" download="pa02-02-before.json">pa02-02-before.json を保存</a>
-        </li>
-        <li id="old-pa02-03-before">
-          <h3>第2章 PA02-03 お茶</h3>
-          <p>湖畔の町でベンチを調べ、「お茶のことを聞く」を選ぶ。</p>
-          <a class="download" href="files/24384b0/pa02-03-before.json" download="pa02-03-before.json">pa02-03-before.json を保存</a>
-        </li>
-        <li id="old-pa03-01-before">
-          <h3>第3章 PA03-01</h3>
-          <p>学院の掲示物を調べる</p>
-          <a class="download" href="files/24384b0/pa03-01-before.json" download="pa03-01-before.json">pa03-01-before.json を保存</a>
-        </li>
-        <li id="old-pa03-02-before">
-          <h3>第3章 PA03-02</h3>
-          <p>甘味店の席を調べる</p>
-          <a class="download" href="files/24384b0/pa03-02-before.json" download="pa03-02-before.json">pa03-02-before.json を保存</a>
-        </li>
-        <li id="old-pa03-03-before">
-          <h3>第3章 PA03-03</h3>
-          <p>詰所の練習用木剣を調べる</p>
-          <a class="download" href="files/24384b0/pa03-03-before.json" download="pa03-03-before.json">pa03-03-before.json を保存</a>
-        </li>
-        <li id="old-pa03-04-before">
-          <h3>第3章 PA03-04</h3>
-          <p>見晴らし台の観察点を調べる</p>
-          <a class="download" href="files/24384b0/pa03-04-before.json" download="pa03-04-before.json">pa03-04-before.json を保存</a>
-        </li>
-      </ul>
-    </section>
-    <section>
-      <h2>補助セーブ</h2>
-      <ul>
-        <li id="ch01-end">
-          <h3>第1章完了状態（補助）</h3>
-          <p>第1章の章末会話後の補助データ。現行Buildで取込と読込を確認済み。</p>
-          <a class="download" href="files/24384b0/ch01-end.json" download="ch01-end.json">ch01-end.json を保存</a>
-        </li>
-        <li id="ch02-end">
-          <h3>第2章完了・第3章切替直前（補助）</h3>
-          <p>南門到着後、通常決定操作で章切替確認を開く。第3章進行検査に使用済み。</p>
-          <a class="download" href="files/24384b0/ch02-end.json" download="ch02-end.json">ch02-end.json を保存</a>
-        </li>
-        <li id="ch03-device-before-stop">
-          <h3>第3章・装置停止直前</h3>
-          <p>操作盤を調べて「はい」を選ぶ。装置音の停止を確認できます。</p>
-          <a class="download" href="files/24384b0/ch03-device-before-stop.json" download="ch03-device-before-stop.json">ch03-device-before-stop.json を保存</a>
-        </li>
-      </ul>
-    </section>
-  </details>
-    </details>
-    </details>
-    </details>
-    </details>
-    </details>
-    </details>
-  </main>
-</body>
-</html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>試遊用セーブ一覧｜星の届く場所</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:1.2rem;max-width:66rem;background:#0d1c2a;color:#f0f5fc;font:16px/1.65 system-ui,sans-serif}
+header{border-bottom:1px solid #486076;padding:1rem 0}h1,h2,h3,p{margin:0 0 .45rem}h1{font-size:clamp(1.5rem,5vw,2.25rem);letter-spacing:.03em}h2{font-size:1.35rem;margin:1.6rem 0 .8rem}
+h3{font-size:1.14rem}small{color:#abccda}a{color:#8ae4d6;text-underline-offset:4px}a:focus-visible{outline:3px solid #ffda96}
+.warn{padding:1rem;border-left:4px solid #efc378;background:#2e2c2d;color:#ffe3af;margin:.8rem 0}
+nav,.cards{display:grid;gap:.7rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,18em),1fr))}
+nav{grid-template-columns:repeat(auto-fit,minmax(4.6rem,1fr));margin-top:1rem}
+nav a,.button{display:block;text-decoration:none;text-align:center;font-weight:650;padding:.65rem .55rem;border-radius:.55rem;background:#234159;color:#eff9ff}
+.button{color:#0a2934;background:#8ce0cc;margin-top:auto}a.button:hover,nav a:hover{background:#ffdfa6;color:#0b2531}
+article{display:flex;flex-direction:column;gap:.35rem;padding:1rem;border:1px solid #39526b;background:#152b40;border-radius:.8rem}
+article p{color:#d6e4f4}.lead{color:#ffdc9c}section{scroll-margin-top:1rem}ol{padding-left:1.55rem}li{margin-bottom:.3rem}
+.top{display:inline-block;padding:.75rem 0}.quick{display:flex;flex-wrap:wrap;gap:.35rem 1.25rem}.quick a{padding:.6rem 0}
+</style><body><header id="top"><small>星の届く場所　／　監督試遊版　Build 7129c4a</small>
+<h1>試遊用セーブ一覧</h1>
+<p class="warn">保存形式を刷新しました。旧試遊版のセーブデータには対応していません。今回の新しいセーブデータをご利用ください。</p>
+<ol><li>確認したい地点の「JSONを保存」を押してダウンロードします。</li>
+<li><a href="../develop/">ゲームを起動</a>し、タイトル右下の Build 7129c4a を確認します。</li>
+<li>「つづきから」または「記録」で空き手動枠を選び、「JSON取込」から保存したファイルを指定します。</li>
+<li>「実行する」を押し、同じ枠で「読む」を選びます。使用中の枠は上書きにご注意ください。</li></ol>
+<p>全47件。各地点は独立した試遊用記録です。第2・3章の開始は前章末の記録を兼ねています。</p>
+<a class="button" href="../develop/">ゲームを起動</a>
+<nav><a href="#c1">第1章</a><a href="#c2">第2章</a><a href="#c3">第3章</a><a href="#c4">第4章</a><a href="#c5">第5章</a><a href="#c6">第6章</a><a href="#c7">第7章</a></nav>
+<div class="quick"><a href="#shop">店舗売買</a><a href="#plaza">詰所往復</a><a href="#allen">再会前</a><a href="#ch07-end">第7章クリア済み</a></div></header>
+<section id="c1"><h2>第1章</h2>
+<p>章の最初から遊ぶ場合は <a href="../develop/">ゲームを起動</a> して「はじめから」を選びます。</p>
+<div class="cards">
+<article id="ch01-herbs"><small>第1章　·　Build 7129c4a</small><h3>薬草地からの帰り</h3><p class="lead">エルムの森</p><p>初戦前の操作。本道を西へ進み、会話を送る。</p><a class="button" href="7129c4a/ch01-herbs.json" download="ch01-herbs.json" aria-label="第1章 薬草地からの帰りのJSONを保存">JSONを保存　511 B</a></article>
+<article id="pa01-01"><small>第1章　·　Build 7129c4a</small><h3>PA 01　食堂</h3><p class="lead">リーヴェの食堂</p><p>ラナとの会話。帳場で決定し、魚料理の話を聞いて味見する。</p><a class="button" href="7129c4a/pa01-01.json" download="pa01-01.json" aria-label="第1章 PA 01　食堂のJSONを保存">JSONを保存　703 B</a></article>
+<article id="pa01-02"><small>第1章　·　Build 7129c4a</small><h3>PA 02　紋章灯</h3><p class="lead">リーヴェの宿</p><p>宿の調査。紋章灯を調べ、リュネに聞く。</p><a class="button" href="7129c4a/pa01-02.json" download="pa01-02.json" aria-label="第1章 PA 02　紋章灯のJSONを保存">JSONを保存　810 B</a></article>
+<article id="pa01-03"><small>第1章　·　Build 7129c4a</small><h3>PA 03　魚台</h3><p class="lead">港市場</p><p>選択と会計。魚台で品定めをしてダリオに話す。</p><a class="button" href="7129c4a/pa01-03.json" download="pa01-03.json" aria-label="第1章 PA 03　魚台のJSONを保存">JSONを保存　703 B</a></article>
+<article id="ch01-finale"><small>第1章　·　Build 7129c4a</small><h3>章末直前</h3><p class="lead">リーヴェの宿屋前</p><p>再合流と旅支度。リュネに道案内を頼み、マルク商店の帳場へ。</p><a class="button" href="7129c4a/ch01-finale.json" download="ch01-finale.json" aria-label="第1章 章末直前のJSONを保存">JSONを保存　964 B</a></article>
+<article id="ch01-end"><small>第1章　·　Build 7129c4a</small><h3>章末完了・第2章へ</h3><p class="lead">エルムの森の北口</p><p>第2章の開始。北へ進み、移動を承認する。</p><a class="button" href="7129c4a/ch01-end.json" download="ch01-end.json" aria-label="第1章 章末完了・第2章へのJSONを保存">JSONを保存　907 B</a></article>
+</div><a class="top" href="#top">一覧の先頭に戻る ↑</a></section>
+<section id="c2"><h2>第2章</h2>
+<p><a href="#ch01-end">第2章の開始用セーブ</a> は第1章の章末完了と共通です。</p>
+<div class="cards">
+<article id="pa02-01"><small>第2章　·　Build 7129c4a</small><h3>PA 01　馬車と馬</h3><p class="lead">湖畔街道</p><p>街道での調査。車輪の跡を調べて馬車のことを聞く。</p><a class="button" href="7129c4a/pa02-01.json" download="pa02-01.json" aria-label="第2章 PA 01　馬車と馬のJSONを保存">JSONを保存　1,025 B</a></article>
+<article id="pa02-02"><small>第2章　·　Build 7129c4a</small><h3>PA 02　温泉</h3><p class="lead">宿の待合</p><p>宿での会話。椅子を調べて「話してみる」を選ぶ。</p><a class="button" href="7129c4a/pa02-02.json" download="pa02-02.json" aria-label="第2章 PA 02　温泉のJSONを保存">JSONを保存　996 B</a></article>
+<article id="pa02-03"><small>第2章　·　Build 7129c4a</small><h3>PA 03　お茶</h3><p class="lead">湖畔の町</p><p>町での会話。ベンチを調べてお茶のことを聞く。</p><a class="button" href="7129c4a/pa02-03.json" download="pa02-03.json" aria-label="第2章 PA 03　お茶のJSONを保存">JSONを保存　997 B</a></article>
+<article id="ch02-solo"><small>第2章　·　Build 7129c4a</small><h3>単独出撃からの編成</h3><p class="lead">南門手前</p><p>代表と出撃の切替。出撃編成でリュネにレオンを加えて確定する。</p><a class="button" href="7129c4a/ch02-solo.json" download="ch02-solo.json" aria-label="第2章 単独出撃からの編成のJSONを保存">JSONを保存　1,052 B</a></article>
+<article id="ch02-finale"><small>第2章　·　Build 7129c4a</small><h3>章末直前</h3><p class="lead">北街道の迂回路</p><p>南門到着と章末案内。北へ進み、南門で会話を送る。</p><a class="button" href="7129c4a/ch02-finale.json" download="ch02-finale.json" aria-label="第2章 章末直前のJSONを保存">JSONを保存　1,035 B</a></article>
+<article id="ch02-end"><small>第2章　·　Build 7129c4a</small><h3>章末完了・第3章へ</h3><p class="lead">王都南門</p><p>第3章の開始。近くの案内板を調べ、城へ向かう選択肢を選ぶ。</p><a class="button" href="7129c4a/ch02-end.json" download="ch02-end.json" aria-label="第2章 章末完了・第3章へのJSONを保存">JSONを保存　1,010 B</a></article>
+</div><a class="top" href="#top">一覧の先頭に戻る ↑</a></section>
+<section id="c3"><h2>第3章</h2>
+<p><a href="#ch02-end">第3章の開始用セーブ</a> は第2章の章末完了と共通です。</p>
+<div class="cards">
+<article id="ch03-audience"><small>第3章　·　Build 7129c4a</small><h3>謁見前</h3><p class="lead">王城・謁見室</p><p>入室後の進行。室内の本道を北へ進む。</p><a class="button" href="7129c4a/ch03-audience.json" download="ch03-audience.json" aria-label="第3章 謁見前のJSONを保存">JSONを保存　1,042 B</a></article>
+<article id="ch03-after"><small>第3章　·　Build 7129c4a</small><h3>謁見後</h3><p class="lead">王城・謁見室</p><p>退出時の会話。南へ戻り、通路を進む。</p><a class="button" href="7129c4a/ch03-after.json" download="ch03-after.json" aria-label="第3章 謁見後のJSONを保存">JSONを保存　1,068 B</a></article>
+<article id="ch03-recommend"><small>第3章　·　Build 7129c4a</small><h3>おすすめ編成</h3><p class="lead">学院玄関</p><p>加入時の編成。南へ進み、会話でおすすめ編成を確認する。</p><a class="button" href="7129c4a/ch03-recommend.json" download="ch03-recommend.json" aria-label="第3章 おすすめ編成のJSONを保存">JSONを保存　1,193 B</a></article>
+<article id="pa03-01"><small>第3章　·　Build 7129c4a</small><h3>PA 01　掲示物</h3><p class="lead">学院</p><p>掲示物の調査。掲示物を調べる。</p><a class="button" href="7129c4a/pa03-01.json" download="pa03-01.json" aria-label="第3章 PA 01　掲示物のJSONを保存">JSONを保存　1,337 B</a></article>
+<article id="pa03-02"><small>第3章　·　Build 7129c4a</small><h3>PA 02　甘味店</h3><p class="lead">甘味店</p><p>店内での会話。席を調べる。</p><a class="button" href="7129c4a/pa03-02.json" download="pa03-02.json" aria-label="第3章 PA 02　甘味店のJSONを保存">JSONを保存　1,905 B</a></article>
+<article id="pa03-03"><small>第3章　·　Build 7129c4a</small><h3>PA 03　木剣</h3><p class="lead">詰所</p><p>練習用具の調査。練習用木剣を調べる。</p><a class="button" href="7129c4a/pa03-03.json" download="pa03-03.json" aria-label="第3章 PA 03　木剣のJSONを保存">JSONを保存　1,710 B</a></article>
+<article id="pa03-04"><small>第3章　·　Build 7129c4a</small><h3>PA 04　見晴らし台</h3><p class="lead">見晴らし台</p><p>眺望に関する会話。観察点を調べる。</p><a class="button" href="7129c4a/pa03-04.json" download="pa03-04.json" aria-label="第3章 PA 04　見晴らし台のJSONを保存">JSONを保存　2,004 B</a></article>
+<article id="ch03-finale"><small>第3章　·　Build 7129c4a</small><h3>章末直前</h3><p class="lead">施設入口</p><p>出発前の相談。室内へ進み、出発について相談する。</p><a class="button" href="7129c4a/ch03-finale.json" download="ch03-finale.json" aria-label="第3章 章末直前のJSONを保存">JSONを保存　1,592 B</a></article>
+<article id="ch03-end"><small>第3章　·　Build 7129c4a</small><h3>章末完了・第4章へ</h3><p class="lead">王都東門</p><p>東門の通行。東へ進み、移動を承認する。</p><a class="button" href="7129c4a/ch03-end.json" download="ch03-end.json" aria-label="第3章 章末完了・第4章へのJSONを保存">JSONを保存　1,577 B</a></article>
+</div><a class="top" href="#top">一覧の先頭に戻る ↑</a></section>
+<section id="c4"><h2>第4章</h2>
+<div class="cards">
+<article id="ch04-start"><small>第4章　·　Build 7129c4a</small><h3>第4章開始</h3><p class="lead">東の山岳街道・麓</p><p>入山後の探索。街道を進み、国境の砦へ向かう。</p><a class="button" href="7129c4a/ch04-start.json" download="ch04-start.json" aria-label="第4章 第4章開始のJSONを保存">JSONを保存　1,623 B</a></article>
+<article id="ch04-stream"><small>第4章　·　Build 7129c4a</small><h3>山道の調査</h3><p class="lead">国境東側の山道</p><p>沢と足跡の調査。北の沢と東の足跡を調べ、依頼人に報告する。</p><a class="button" href="7129c4a/ch04-stream.json" download="ch04-stream.json" aria-label="第4章 山道の調査のJSONを保存">JSONを保存　1,697 B</a></article>
+<article id="ch04-battle"><small>第4章　·　Build 7129c4a</small><h3>貯水洞の奥へ</h3><p class="lead">下部貯水洞</p><p>固定戦前の探索。北へ進み、機械に近づく。</p><a class="button" href="7129c4a/ch04-battle.json" download="ch04-battle.json" aria-label="第4章 貯水洞の奥へのJSONを保存">JSONを保存　2,055 B</a></article>
+<article id="ch04-finale"><small>第4章　·　Build 7129c4a</small><h3>章末直前</h3><p class="lead">共同鉱山・集落</p><p>山裾街道への出発。集落の東口から街道を東へ進む。</p><a class="button" href="7129c4a/ch04-finale.json" download="ch04-finale.json" aria-label="第4章 章末直前のJSONを保存">JSONを保存　2,121 B</a></article>
+<article id="ch04-end"><small>第4章　·　Build 7129c4a</small><h3>章末完了・第5章へ</h3><p class="lead">ベルクへの山裾街道</p><p>街道からの移動。東へ進み、ベルクへの移動を承認する。</p><a class="button" href="7129c4a/ch04-end.json" download="ch04-end.json" aria-label="第4章 章末完了・第5章へのJSONを保存">JSONを保存　2,172 B</a></article>
+</div><a class="top" href="#top">一覧の先頭に戻る ↑</a></section>
+<section id="c5"><h2>第5章</h2>
+<div class="cards">
+<article id="ch05-start"><small>第5章　·　Build 7129c4a</small><h3>第5章開始</h3><p class="lead">ベルク西門・市場</p><p>入町後の探索。市場の案内板へ進む。</p><a class="button" href="7129c4a/ch05-start.json" download="ch05-start.json" aria-label="第5章 第5章開始のJSONを保存">JSONを保存　2,205 B</a></article>
+<article id="ch05-road"><small>第5章　·　Build 7129c4a</small><h3>荷役地区</h3><p class="lead">ベルク荷役地区</p><p>荷物の確認。荷役受付へ入り、番号を確認する。</p><a class="button" href="7129c4a/ch05-road.json" download="ch05-road.json" aria-label="第5章 荷役地区のJSONを保存">JSONを保存　2,235 B</a></article>
+<article id="ch05-test"><small>第5章　·　Build 7129c4a</small><h3>試験機前</h3><p class="lead">試験機区画・中央室</p><p>試験機への接近。北へ進み、戦闘前の案内を確認する。</p><a class="button" href="7129c4a/ch05-test.json" download="ch05-test.json" aria-label="第5章 試験機前のJSONを保存">JSONを保存　2,557 B</a></article>
+<article id="ch05-finale"><small>第5章　·　Build 7129c4a</small><h3>章末直前</h3><p class="lead">北街道・ベルク口</p><p>北街道の進行。街道を北へ進む。</p><a class="button" href="7129c4a/ch05-finale.json" download="ch05-finale.json" aria-label="第5章 章末直前のJSONを保存">JSONを保存　2,688 B</a></article>
+<article id="ch05-end"><small>第5章　·　Build 7129c4a</small><h3>章末完了・第6章へ</h3><p class="lead">北街道・ベルク口</p><p>首都方面への移動。北へ進み、移動を承認する。</p><a class="button" href="7129c4a/ch05-end.json" download="ch05-end.json" aria-label="第5章 章末完了・第6章へのJSONを保存">JSONを保存　2,675 B</a></article>
+</div><a class="top" href="#top">一覧の先頭に戻る ↑</a></section>
+<section id="c6"><h2>第6章</h2>
+<div class="cards">
+<article id="ch06-start"><small>第6章　·　Build 7129c4a</small><h3>第6章開始</h3><p class="lead">北街道・高原</p><p>街道からの探索。街道を北へ進む。</p><a class="button" href="7129c4a/ch06-start.json" download="ch06-start.json" aria-label="第6章 第6章開始のJSONを保存">JSONを保存　2,739 B</a></article>
+<article id="city"><small>第6章　·　Build 7129c4a</small><h3>首都入町直前</h3><p class="lead">北街道・高原の北端</p><p>入町時の会話。北へ進み、入町後も北へ歩く。</p><a class="button" href="7129c4a/city.json" download="city.json" aria-label="第6章 首都入町直前のJSONを保存">JSONを保存　2,733 B</a></article>
+<article id="shop"><small>第6章　·　Build 7129c4a</small><h3>消耗品の売買</h3><p class="lead">首都の道具店</p><p>購入・売却と残高。正面の店員に話し、品物と数量を選ぶ。</p><a class="button" href="7129c4a/shop.json" download="shop.json" aria-label="第6章 消耗品の売買のJSONを保存">JSONを保存　2,776 B</a></article>
+<article id="equipment"><small>第6章　·　Build 7129c4a</small><h3>装備品の売買</h3><p class="lead">首都の装備店</p><p>購入済みの剣と装備制限。正面の店員に話す。未装備の剣を売るか、装備後に売却一覧を確認する。</p><a class="button" href="7129c4a/equipment.json" download="equipment.json" aria-label="第6章 装備品の売買のJSONを保存">JSONを保存　2,810 B</a></article>
+<article id="plaza"><small>第6章　·　Build 7129c4a</small><h3>中央広場と衛兵詰所</h3><p class="lead">首都中央広場</p><p>移動と自動保存。北へ進んで詰所に入り、南へ戻る。記録から自動枠を読む。</p><a class="button" href="7129c4a/plaza.json" download="plaza.json" aria-label="第6章 中央広場と衛兵詰所のJSONを保存">JSONを保存　2,759 B</a></article>
+<article id="allen"><small>第6章　·　Build 7129c4a</small><h3>アレン再会前</h3><p class="lead">衛兵詰所</p><p>当直への照会。正面の当直に話しかけ、会話を送る。</p><a class="button" href="7129c4a/allen.json" download="allen.json" aria-label="第6章 アレン再会前のJSONを保存">JSONを保存　2,759 B</a></article>
+<article id="vera"><small>第6章　·　Build 7129c4a</small><h3>搬出区画の手前</h3><p class="lead">機材搬出区画</p><p>仲間の反応。北へ進み、会話を送る。</p><a class="button" href="7129c4a/vera.json" download="vera.json" aria-label="第6章 搬出区画の手前のJSONを保存">JSONを保存　3,145 B</a></article>
+<article id="ch06-finale"><small>第6章　·　Build 7129c4a</small><h3>章末直前</h3><p class="lead">北東街道・首都口</p><p>街道の出口。道に沿って東へ進む。</p><a class="button" href="7129c4a/ch06-finale.json" download="ch06-finale.json" aria-label="第6章 章末直前のJSONを保存">JSONを保存　3,249 B</a></article>
+<article id="ch06-end"><small>第6章　·　Build 7129c4a</small><h3>章末完了・第7章へ</h3><p class="lead">北東街道・首都口</p><p>章をまたぐ移動。東へ進み、第7章への移動を承認する。</p><a class="button" href="7129c4a/ch06-end.json" download="ch06-end.json" aria-label="第6章 章末完了・第7章へのJSONを保存">JSONを保存　3,236 B</a></article>
+</div><a class="top" href="#top">一覧の先頭に戻る ↑</a></section>
+<section id="c7"><h2>第7章</h2>
+<div class="cards">
+<article id="ch07-start"><small>第7章　·　Build 7129c4a</small><h3>第7章開始</h3><p class="lead">北東山岳・風の尾根</p><p>章移動直後の会話。尾根を東へ進む。</p><a class="button" href="7129c4a/ch07-start.json" download="ch07-start.json" aria-label="第7章 第7章開始のJSONを保存">JSONを保存　3,296 B</a></article>
+<article id="stones"><small>第7章　·　Build 7129c4a</small><h3>三石の調査</h3><p class="lead">山腹の旧歩道</p><p>依頼受注後の目印。分かれ道の上下にある石積みをそれぞれ調べる。</p><a class="button" href="7129c4a/stones.json" download="stones.json" aria-label="第7章 三石の調査のJSONを保存">JSONを保存　3,380 B</a></article>
+<article id="patrol"><small>第7章　·　Build 7129c4a</small><h3>廃鉱の入口</h3><p class="lead">廃鉱・西坑</p><p>固定戦への接近。坑道を東へたどり、巡回機に近づく。</p><a class="button" href="7129c4a/patrol.json" download="patrol.json" aria-label="第7章 廃鉱の入口のJSONを保存">JSONを保存　3,355 B</a></article>
+<article id="device"><small>第7章　·　Build 7129c4a</small><h3>指令室の装置</h3><p class="lead">山岳指令室</p><p>装置と固定戦。室内を北へ進み、対峙と設備の様子を確認する。</p><a class="button" href="7129c4a/device.json" download="device.json" aria-label="第7章 指令室の装置のJSONを保存">JSONを保存　3,471 B</a></article>
+<article id="contact"><small>第7章　·　Build 7129c4a</small><h3>通信直前</h3><p class="lead">山岳通信中継室</p><p>通信と探索復帰。正面の通信設備を調べ、会話を送る。</p><a class="button" href="7129c4a/contact.json" download="contact.json" aria-label="第7章 通信直前のJSONを保存">JSONを保存　3,612 B</a></article>
+<article id="ch07-finale"><small>第7章　·　Build 7129c4a</small><h3>最終イベント直前</h3><p class="lead">外来施設・保守入口</p><p>章末の選択。東へ進み、奥の入口を調べて進む。</p><a class="button" href="7129c4a/ch07-finale.json" download="ch07-finale.json" aria-label="第7章 最終イベント直前のJSONを保存">JSONを保存　3,673 B</a></article>
+<article id="ch07-end"><small>第7章　·　Build 7129c4a</small><h3>第7章クリア済み</h3><p class="lead">外来施設・保守入口</p><p>章末確定後の基準記録。目標と編成を確認し、必要なら別枠に保存。第8章には進めません。</p><a class="button" href="7129c4a/ch07-end.json" download="ch07-end.json" aria-label="第7章 第7章クリア済みのJSONを保存">JSONを保存　3,659 B</a></article>
+</div><a class="top" href="#top">一覧の先頭に戻る ↑</a></section>
+</body></html>
